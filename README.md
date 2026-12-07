@@ -1,0 +1,24 @@
+# Rosetta.WBSps.ca
+
+The Rosetta Stone of the Ward-Beck XTM: every word of the console beside its translation, and the engine that turns
+the whole page into another language. In the MXL theme each push of the MXL logo steps English → French → German →
+Dutch → Ukrainian (the EBU five) and back; 43 languages in all, each in each country it is spoken in, are an address
+of the console (`/fr-CA`, `/de-CH`, `/ar-EG` …).
+
+| File | |
+|---|---|
+| `rosetta.json` | the word list: every English word and phrase of the console beside its French, German, Dutch and Ukrainian (`words`), and the tooltips as whole sentences (`sentences`, each number a `#`). An all-lower-case word matches any case; one with capitals only as written (IN, OUT on keys); `"exact": true` makes a lower-case word match only as written; `"name": true` marks a name (Ward-Beck, Linux, Dante): as written in the Latin-letter languages, in Cyrillic in Ukrainian |
+| `rosetta/<code>.json` | the other 38 languages, each its words by their English, fetched only when shown; `rosetta/languages.json` every language, its countries and addresses (written by `tools/check-rosetta.mjs`) |
+| `rosetta.html` | the Rosetta guide (the XTM's GUIDES side bar): a searchable table of every word in every language, the column of the language shown marked |
+| `web/rosetta.ts` | the engine: text nodes, tooltips, canvas text and dot-matrix screens turned to the language shown, each node's English kept so English comes back exactly; the longest phrase first, the original's case kept; names joined by `. - _ / @`, code, URLs, JSON and HTTP methods left as typed |
+| `web/locales.ts` | the languages, their countries, the address of each and the logo's cycle (`CYCLE`) |
+| `tools/check-rosetta.mjs` | checks every language file against the word list (run by the XTM's `npm run build`) |
+
+The XTM ([XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca)) carries this repository as the submodule
+`Rosetta.WBSps.ca/`; its `public/` links `rosetta.json`, `rosetta/` and `rosetta.html` here, and its code imports
+`Rosetta.WBSps.ca/web/rosetta.ts`. To add a word, add it to `rosetta.json` (and to each `rosetta/<code>.json`), then
+`node tools/check-rosetta.mjs`.
+
+The translations are machine-made and want a fluent speaker's eye: corrections welcome.
+
+Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
