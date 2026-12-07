@@ -16,25 +16,24 @@
  * Every language of the EBU list (web/locales.ts), each in each country it is spoken in, is an address (user,
  * 2026-12-06: "I would like each of these to be a part of the URL"): xtm.wbsps.ca/fr-CA opens MXL in French, and each
  * push of the logo writes the language shown into the address (English with no country of its own is the bare
- * address). The first five keep their words here in rosetta.json; the others are rosetta/<code>.json, loaded
- * when first shown. A word a language's file lacks (a new one) stays in English. Arabic and Hebrew are written right
+ * address). rosetta.json is the English; every language is rosetta/<code>.json (its words by their English, and
+ * for the EBU five the tooltips as whole sentences), loaded when first shown. A word a language's file lacks (a new one) stays in English. Arabic and Hebrew are written right
  * to left inside their own text (the console's layout stays as it is); on dot-matrix screens they run right to left.
  */
-import { BUILT_IN, LANGUAGES, appFolder, nextLocale, parseLocale, pathLocale, tagOf, type Locale } from './locales';
+import { LANGUAGES, appFolder, nextLocale, parseLocale, pathLocale, tagOf, type Locale } from './locales';
 
 export type Lang = string;
 /** the language alone, for the Rosetta guide (rosetta.html); the locale (fr-CA) beside it */
 const KEY = 'xtm.lang';
 const KEY_LOCALE = 'xtm.locale';
 
+/** the English: every word and phrase of the console */
 interface Doc {
-  languages: { code: Lang; name: string }[];
   words: (Record<Lang, string> & { exact?: boolean; name?: boolean })[];
-  /** whole sentences (the tooltips), each number a # put back in order: read as sentences, not word by word */
-  sentences?: Record<Lang, string>[];
 }
-/** a language of its own file: its name and its words by their English */
-interface LangFile { code: string; name: string; dir?: 'ltr' | 'rtl'; words: Record<string, string> }
+/** a language of its own file: its name, its words by their English and (the EBU five) the tooltips as whole
+ *  sentences by their English, each number a # put back in order: read as sentences, not word by word */
+interface LangFile { code: string; name: string; dir?: 'ltr' | 'rtl'; words: Record<string, string>; sentences?: Record<string, string> }
 let doc: Doc | null = null;
 const files = new Map<string, LangFile>();
 const EN: Locale = { lang: 'en', country: 'CA' };
@@ -51,11 +50,10 @@ const anyCase = new Map<string, Record<Lang, string>>();
 const cache = new Map<string, string>();
 /** names in capitals: the name entries again, by their capitals form */
 const shout = new Map<string, Doc['words'][number]>();
-const sentences = new Map<string, Record<Lang, string>>();
 const NUM = /\d+(?:\.\d+)?/g;
-/** a word in the language shown: rosetta.json's own column, or the language's file */
+/** a word in the language shown, from the language's file */
 const wordIn = (w: Record<Lang, string>): string | undefined => {
-  const t = BUILT_IN.has(lang) ? w[lang] : files.get(lang)?.words[w.en!];
+  const t = files.get(lang)?.words[w.en!];
   // Swiss and Liechtenstein German write ss for ß
   return t !== undefined && lang === 'de' && (country === 'CH' || country === 'LI') ? t.replace(/ß/g, 'ss') : t;
 };
@@ -65,7 +63,6 @@ const isMxl = () => document.body?.classList.contains('theme-mxl') ?? false;
 const escRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 function build(d: Doc): void {
-  for (const t of d.sentences ?? []) sentences.set(t.en, t);
   for (const w of d.words) (w.en === w.en.toLowerCase() && !w.exact ? anyCase : exact).set(w.en, w);
   // a name in capitals (BLUETOOTH, MICROCOM) is the same name
   for (const w of d.words) if (w.name && w.en !== w.en.toUpperCase()) shout.set(w.en.toUpperCase(), w);
@@ -101,7 +98,7 @@ export function rosetta(s: string): string {
   const hit = cache.get(s);
   if (hit !== undefined) return hit;
   // a whole sentence first (a tooltip), its numbers put back in the order they came
-  const whole = sentences.get(s.replace(NUM, '#'))?.[lang];
+  const whole = files.get(lang)?.sentences?.[s.replace(NUM, '#')];
   let out: string;
   if (whole) {
     const nums = s.match(NUM) ?? [];
@@ -125,7 +122,7 @@ export function rosetta(s: string): string {
 }
 
 /** the language shown is written in other letters than Latin (its own name tells: Українська) */
-const otherLetters = () => /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(doc?.languages.find((l) => l.code === lang)?.name ?? '');
+const otherLetters = () => /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(files.get(lang)?.name ?? '');
 
 /** word by word (the longest phrase first), each in the original's case */
 // data inside a sentence stays as typed: a JSON body, an HTTP method before its path (the TAP's log lines)
@@ -297,7 +294,7 @@ async function apply(): Promise<void> {
   if (isMxl() && chosen.lang !== 'en') {
     try {
       if (!doc) { doc = await fetchJson('rosetta.json'); build(doc!); }
-      if (!BUILT_IN.has(chosen.lang) && !files.has(chosen.lang)) files.set(chosen.lang, await fetchJson(`rosetta/${chosen.lang}.json`));
+      if (!files.has(chosen.lang)) files.set(chosen.lang, await fetchJson(`rosetta/${chosen.lang}.json`));
     } catch { return; }
   }
   const want: Locale = isMxl() && doc ? chosen : EN;
@@ -311,7 +308,7 @@ async function apply(): Promise<void> {
   doTree(document.body);
   if (lang !== 'en') watcher.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: [...ATTRS] });
   const btn = document.getElementById('btnMxl');
-  const name = (BUILT_IN.has(lang) ? doc?.languages.find((l) => l.code === lang)?.name : files.get(lang)?.name) ?? 'English';
+  const name = files.get(lang)?.name ?? 'English';
   if (btn) btn.dataset.lang = lang, btn.setAttribute('aria-description', name);
   listeners.forEach((f) => f());
   window.dispatchEvent(new Event('resize')); // canvases and dot-matrix screens draw again

@@ -4,7 +4,7 @@
  * check-rosetta.mjs — the Rosetta Stone's languages, checked, and their list for the guide.
  *
  * Reads   web/locales.ts (the languages and their countries), rosetta.json (the English words and the
- *         first five languages), rosetta/<code>.json (each other language).
+ *         words), rosetta/<code>.json (each language: its words and, for the EBU five, its sentences).
  * Writes  rosetta/languages.json: every language, its own name, its countries and so its addresses
  *         (/fr-CA …), for the Rosetta guide (rosetta.html).
  * Reports each language's words missing (a word added to rosetta.json since: it shows in English until added) and
@@ -21,7 +21,6 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const src = readFileSync(join(ROOT, 'web/locales.ts'), 'utf8');
 const langs = [...src.matchAll(/\{ code: '([a-z]+)', en: '([^']+)', countries: \[([^\]]*)\](, rtl: true)? \}/g)]
   .map((m) => ({ code: m[1], en: m[2], countries: [...m[3].matchAll(/'([A-Z]{2})'/g)].map((c) => c[1]), rtl: !!m[4] }));
-const BUILT_IN = ['en', 'fr', 'de', 'nl', 'uk'];
 const stone = JSON.parse(readFileSync(join(ROOT, 'rosetta.json'), 'utf8'));
 const english = stone.words.map((w) => w.en);
 const only = process.argv.includes('--missing') ? process.argv[process.argv.indexOf('--missing') + 1]?.split('-')[0] : null;
@@ -30,10 +29,8 @@ let bad = 0;
 const out = [];
 for (const l of langs) {
   let name = l.en, have;
-  if (BUILT_IN.includes(l.code)) {
-    name = stone.languages.find((x) => x.code === l.code)?.name ?? l.en;
-    have = new Set(stone.words.filter((w) => w[l.code] !== undefined).map((w) => w.en));
-  } else {
+  if (l.code === 'en') have = new Set(english);
+  else {
     const f = join(ROOT, 'rosetta', `${l.code}.json`);
     if (!existsSync(f)) { console.error(`rosetta: ${l.code} (${l.en}) has no file rosetta/${l.code}.json`); bad++; continue; }
     let d;

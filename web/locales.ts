@@ -65,9 +65,6 @@ export const LANGUAGES: Language[] = [
 ];
 
 export const LANG_CODES = LANGUAGES.map((l) => l.code);
-/** the words of these are in rosetta.json; every other language has its own file */
-export const BUILT_IN = new Set(['en', 'fr', 'de', 'nl', 'uk']);
-
 /** A locale: a language in a country (fr-CA). */
 export interface Locale { lang: string; country: string }
 export const tagOf = (l: Locale) => `${l.lang}-${l.country}`;
