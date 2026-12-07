@@ -41,3 +41,11 @@ The XTM (Ward-Beck Systems) is a broadcast audio console in a web page: meters (
 ## Checks
 - `node tools/check-rosetta.mjs` — every word, phrase and sentence present in every language; a wrong `#` count fails the build.
 - `python3 tools/lint-rosetta.py [code …] [--show N]` — L1 English left in a sentence where the language has its own word; L2 a CAPITALS key label not as the screen shows it; L3 a sentence left in English; L4 a word entry equal to the English (fine for real loanwords).
+
+## Key labels: length and checks
+
+- Footer and side-panel group keys (INPUTS … INTERCOM) are one fixed width: prefer the short noun (ANALYSE, not ANALYSATOREN). A name that is still too wide is set smaller by the XTM (`fitSideKeys`), never cut.
+- Labels are capitals entries in `words`; the CAPITALS entry wins over the lowercase word, so a key can be shorter than the running-text word.
+- One term per file: ring = buffer, OUT ≠ OFF (Dutch), CLIP = clipping (not a video clip or an edit cut), CREST = crest factor (not PEAK).
+- Every label was reviewed by a second, independent pass (2026-12-07): 10,479 checked, 246 corrected.
+- Known limit: PATTERN is one English key for both the test bit pattern and the microphone polar pattern.
