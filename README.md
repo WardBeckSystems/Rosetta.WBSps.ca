@@ -11,6 +11,7 @@ of the console (`/fr-CA`, `/de-CH`, `/ar-EG` …).
 | `rosetta/<code>.json` | the other 38 languages, each its words by their English, fetched only when shown; `rosetta/languages.json` every language, its countries and addresses (written by `tools/check-rosetta.mjs`) |
 | `rosetta.html` | the Rosetta guide (the XTM's GUIDES side bar): a searchable table of every word in every language, the column of the language shown marked |
 | `web/rosetta.ts` | the engine: text nodes, tooltips, canvas text and dot-matrix screens turned to the language shown, each node's English kept so English comes back exactly; the longest phrase first, the original's case kept; names joined by `. - _ / @`, code, URLs, JSON and HTTP methods left as typed |
+| `web/font-5x7-world.ts` | the dot-matrix letters of the world's scripts (Greek, Cyrillic, Armenian, Georgian, Hebrew, Arabic, Tifinagh …), beside the XTM's Latin `font-5x7.ts` |
 | `web/locales.ts` | the languages, their countries, the address of each and the logo's cycle (`CYCLE`) |
 | `tools/check-rosetta.mjs` | checks every language file against the word list (run by the XTM's `npm run build`) |
 
@@ -21,4 +22,4 @@ The XTM ([XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca)) carrie
 
 The translations are machine-made and want a fluent speaker's eye: corrections welcome.
 
-Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
+Copyright (c) 2016 Tony Kuzub, author. Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). Usage and permissions: 1@like.audio
