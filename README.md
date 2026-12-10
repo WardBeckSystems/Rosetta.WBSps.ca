@@ -24,4 +24,6 @@ The XTM ([XTM.WBSps.ca](https://github.com/WardBeckSystems/XTM.WBSps.ca)) carrie
 
 The translations are machine-made and want a fluent speaker's eye: corrections welcome.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2016 Tony Kuzub, author. Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). Usage and permissions: 1@like.audio
