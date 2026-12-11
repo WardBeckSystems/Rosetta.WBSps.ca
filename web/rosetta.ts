@@ -242,7 +242,10 @@ for (const proto of [globalThis.CanvasRenderingContext2D?.prototype, (globalThis
   for (const f of ['fillText', 'strokeText', 'measureText'] as const) {
     const orig = (proto as any)[f];
     if (typeof orig !== 'function') continue;
-    (proto as any)[f] = function (this: unknown, t: unknown, ...a: unknown[]) {
+    (proto as any)[f] = function (this: CanvasRenderingContext2D, t: unknown, ...a: unknown[]) {
+      // a canvas left to inherit its direction makes Chrome restyle the page before each text it draws (XTM#70): the
+      // language's direction given it once, the same direction it would have inherited
+      if (this.direction === 'inherit') this.direction = isRtl(lang) ? 'rtl' : 'ltr';
       return orig.call(this, lang === 'en' || typeof t !== 'string' ? t : rosetta(t), ...a);
     };
   }
