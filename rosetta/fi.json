@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "LÄHDÖT",
   "PROCESSORS": "KÄSITTELY",
-  "SCIENCE": "TIEDE"
+  "SCIENCE": "TIEDE",
+  "kit": "pakkaus"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINJA #",

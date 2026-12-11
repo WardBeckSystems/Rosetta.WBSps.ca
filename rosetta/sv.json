@@ -1444,7 +1444,8 @@
   "INPUTS": "INGÅNGAR",
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "UTGÅNGAR",
-  "SCIENCE": "VETENSKAP"
+  "SCIENCE": "VETENSKAP",
+  "kit": "kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz till LINJE #",

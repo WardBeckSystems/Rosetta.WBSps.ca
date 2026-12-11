@@ -1444,7 +1444,8 @@
   "CAPTURE": "OPNAM",
   "INPUTS": "AGÄNG",
   "INTERCOM": "INTERCOM",
-  "OUTPUTS": "AUSGÄNG"
+  "OUTPUTS": "AUSGÄNG",
+  "kit": "Kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz op LEITUNG #",

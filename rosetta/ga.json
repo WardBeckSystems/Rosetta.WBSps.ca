@@ -1444,7 +1444,8 @@
   "INPUTS": "IONCHUIR",
   "INTERCOM": "IDIRCHUM",
   "OUTPUTS": "ASCHUIR",
-  "SCIENCE": "EOLAÍOCHT"
+  "SCIENCE": "EOLAÍOCHT",
+  "kit": "trealamh"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz chuig LÍNE #",

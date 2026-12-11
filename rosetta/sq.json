@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERKOM",
   "OUTPUTS": "DALJE",
   "PROCESSORS": "PËRPUNUES",
-  "SCIENCE": "SHKENCË"
+  "SCIENCE": "SHKENCË",
+  "kit": "kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz te LINJË #",

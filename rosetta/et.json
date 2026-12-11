@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "VÄLJUNDID",
   "PROCESSORS": "TÖÖTLUS",
-  "SCIENCE": "TEADUS"
+  "SCIENCE": "TEADUS",
+  "kit": "komplekt"
  },
  "sentences": {
   "# Hz to LINE #": "Suuna # Hz → LIIN #",

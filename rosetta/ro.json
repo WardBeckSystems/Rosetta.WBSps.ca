@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "IEȘIRI",
   "PROCESSORS": "PROCESOARE",
-  "SCIENCE": "ȘTIINȚĂ"
+  "SCIENCE": "ȘTIINȚĂ",
+  "kit": "kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz către LINIE #",

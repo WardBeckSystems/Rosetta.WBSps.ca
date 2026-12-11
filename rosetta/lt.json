@@ -1444,7 +1444,8 @@
   "INPUTS": "ĮĖJIMAI",
   "OUTPUTS": "IŠĖJIMAI",
   "PROCESSORS": "APDOROJIMAS",
-  "SCIENCE": "MOKSLAS"
+  "SCIENCE": "MOKSLAS",
+  "kit": "rinkinys"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

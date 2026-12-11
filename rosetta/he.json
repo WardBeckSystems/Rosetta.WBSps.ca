@@ -1444,7 +1444,8 @@
   "INTERCOM": "אינטרקום",
   "OUTPUTS": "יציאות",
   "PROCESSORS": "מעבדים",
-  "SCIENCE": "מדע"
+  "SCIENCE": "מדע",
+  "kit": "ערכה"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz אל קו #",

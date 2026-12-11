@@ -1444,7 +1444,8 @@
   "CAPTURE": "CAPTURA",
   "INPUTS": "INTROITUS",
   "OUTPUTS": "EXITUS",
-  "SCIENCE": "SCIENTIA"
+  "SCIENCE": "SCIENTIA",
+  "kit": "apparatus"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz ad LINEAM #",

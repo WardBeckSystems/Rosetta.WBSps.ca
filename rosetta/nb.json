@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "UTGANGER",
   "PROCESSORS": "BEHANDLING",
-  "SCIENCE": "VITENSKAP"
+  "SCIENCE": "VITENSKAP",
+  "kit": "sett"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz til LINJE #",

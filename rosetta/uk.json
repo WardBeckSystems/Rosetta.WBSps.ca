@@ -1444,7 +1444,8 @@
   "INTERCOM": "ІНТЕРКОМ",
   "OUTPUTS": "ВИХОДИ",
   "PROCESSORS": "ОБРОБКА",
-  "SCIENCE": "НАУКА"
+  "SCIENCE": "НАУКА",
+  "kit": "комплект"
  },
  "sentences": {
   "# Hz to LINE #": "Маршрут: # Hz → ЛІНІЯ #",

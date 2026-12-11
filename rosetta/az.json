@@ -1444,7 +1444,8 @@
   "INPUTS": "GİRİŞLƏR",
   "INTERCOM": "İNTERKOM",
   "OUTPUTS": "ÇIXIŞLAR",
-  "SCIENCE": "ELM"
+  "SCIENCE": "ELM",
+  "kit": "dəst"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → XƏTT #",

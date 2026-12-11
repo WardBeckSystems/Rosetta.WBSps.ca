@@ -1444,7 +1444,8 @@
   "INTERCOM": "KALLKERFI",
   "OUTPUTS": "ÚTTÖK",
   "PROCESSORS": "VINNSLA",
-  "SCIENCE": "VÍSINDI"
+  "SCIENCE": "VÍSINDI",
+  "kit": "pakki"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz í LÍNA #",

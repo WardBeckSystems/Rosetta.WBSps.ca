@@ -1444,7 +1444,8 @@
   "INTERCOM": "ԻՆՏԵՐԿՈՄ",
   "OUTPUTS": "ԵԼՔԵՐ",
   "PROCESSORS": "ՄՇԱԿԻՉՆԵՐ",
-  "SCIENCE": "ԳԻՏՈՒԹՅՈՒՆ"
+  "SCIENCE": "ԳԻՏՈՒԹՅՈՒՆ",
+  "kit": "հավաքածու"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz դեպի ԳԻԾ #",

@@ -1444,7 +1444,8 @@
   "CAPTURE": "AUFNAHME",
   "INPUTS": "EINGÄNGE",
   "INTERCOM": "INTERCOM",
-  "OUTPUTS": "AUSGÄNGE"
+  "OUTPUTS": "AUSGÄNGE",
+  "kit": "Kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz auf LEITUNG #",

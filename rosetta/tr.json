@@ -1444,7 +1444,8 @@
   "INTERCOM": "İNTERKOM",
   "OUTPUTS": "ÇIKIŞLAR",
   "PROCESSORS": "İŞLEMCİLER",
-  "SCIENCE": "BİLİM"
+  "SCIENCE": "BİLİM",
+  "kit": "kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → HAT #",

@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERKOM",
   "OUTPUTS": "VÝSTUPY",
   "PROCESSORS": "ZPRACOVÁNÍ",
-  "SCIENCE": "VĚDA"
+  "SCIENCE": "VĚDA",
+  "kit": "sada"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINKA #",

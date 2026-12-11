@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "USCITE",
   "PROCESSORS": "PROCESSORI",
-  "SCIENCE": "SCIENZA"
+  "SCIENCE": "SCIENZA",
+  "kit": "kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz verso LINEA #",

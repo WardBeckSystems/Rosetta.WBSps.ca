@@ -1444,7 +1444,8 @@
   "INPUTS": "BEMENETEK",
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "KIMENETEK",
-  "SCIENCE": "TUDOMÁNY"
+  "SCIENCE": "TUDOMÁNY",
+  "kit": "készlet"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → VONAL #",

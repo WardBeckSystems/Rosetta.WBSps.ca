@@ -1444,7 +1444,8 @@
   "INTERCOM": "IEKŠSAKARI",
   "OUTPUTS": "IZEJAS",
   "PROCESSORS": "APSTRĀDE",
-  "SCIENCE": "ZINĀTNE"
+  "SCIENCE": "ZINĀTNE",
+  "kit": "komplekts"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LĪNIJA #",

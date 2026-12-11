@@ -1444,7 +1444,8 @@
   "OUTPUTS": "გამოსასვლელები",
   "CAPTURE": "ჩაწერა",
   "INTERCOM": "ინტერკომი",
-  "SCIENCE": "მეცნიერება"
+  "SCIENCE": "მეცნიერება",
+  "kit": "ნაკრები"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ხაზი #",

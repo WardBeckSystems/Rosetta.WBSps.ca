@@ -1444,7 +1444,8 @@
   "INPUTS": "مداخل",
   "OUTPUTS": "مخارج",
   "PROCESSORS": "معالجات",
-  "SCIENCE": "علوم"
+  "SCIENCE": "علوم",
+  "kit": "مجموعة"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz إلى خط #",

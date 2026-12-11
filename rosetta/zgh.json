@@ -1444,7 +1444,8 @@
   "INTERCOM": "ⴰⵏⵎⵢⴰⵡⴰⵍ",
   "OUTPUTS": "ⵉⴼⴼⵓⵖⵏ",
   "PROCESSORS": "ⵉⵎⵙⵙⵓⴳⴰⵔⵏ",
-  "SCIENCE": "ⵜⵓⵙⵙⵏⴰ"
+  "SCIENCE": "ⵜⵓⵙⵙⵏⴰ",
+  "kit": "kit"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ⴰⵣⵔⵉⴳ #",

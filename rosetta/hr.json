@@ -1444,7 +1444,8 @@
   "INTERCOM": "INTERKOM",
   "OUTPUTS": "IZLAZI",
   "PROCESSORS": "OBRADA",
-  "SCIENCE": "ZNANOST"
+  "SCIENCE": "ZNANOST",
+  "kit": "komplet"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",
