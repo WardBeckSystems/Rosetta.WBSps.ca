@@ -1,22 +1,27 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * 5x7 dot-matrix glyphs for the world's scripts, beside FONT_5X7 (the XTM's src/views/xtm/lib/font-5x7.ts): 7 rows, 5 bits per row
- * (MSB = left column), single-dot strokes. Capitals only where a script has case (screens are upper-cased);
- * accented letters are not here, they fold to their base letter. Nothing here repeats a FONT_5X7 key.
+ * 5x7 dot-matrix glyphs for the scripts of the world, in addition to FONT_5X7 (src/views/xtm/lib/font-5x7.ts of the
+ * XTM): 7 rows, 5 bits for each row (MSB = left column), strokes one dot wide. Only capitals where a script has case
+ * (the screens show upper case). Accented letters are not here: they fold to their base letter. No key here is also a
+ * FONT_5X7 key.
+ *
+ * Why a separate file: the glyphs are data for the languages of the Rosetta Stone. Used by: src/views/xtm/lib/font-5x7.ts
+ * of the XTM.
  */
+/** The glyphs, by character. */
 export const FONT_5X7_WORLD: Record<string, readonly number[]> = {
-  // Latin letters NFD cannot strip to a base letter (Ð is drawn like Đ)
+  // Latin letters that NFD cannot strip to a base letter (Ð is drawn as Đ).
   'Ł': [16,16,20,24,16,16,31], 'Đ': [14,9,9,29,9,9,14], 'Ð': [14,9,9,29,9,9,14], 'Ø': [15,19,19,21,25,25,30],
   'Æ': [15,20,20,31,20,20,23], 'Œ': [15,20,20,23,20,20,15], 'Þ': [16,30,17,17,30,16,16], 'Ħ': [17,31,17,31,17,17,17],
   'Ə': [14,17,1,31,17,17,14], 'Ŧ': [31,4,4,14,4,4,4], 'Ŋ': [22,25,17,17,17,17,2], 'ẞ': [14,17,18,20,18,17,22],
-  // Greek capitals unlike any Latin or Cyrillic letter ('Ω' and 'Ψ' stay the FONT_5X7 pictographs)
+  // Greek capitals that are not like a Latin or Cyrillic letter ('Ω' and 'Ψ' stay the FONT_5X7 pictographs).
   'Δ': [4,4,10,10,17,17,31], 'Θ': [14,17,17,31,17,17,14], 'Λ': [4,4,10,10,17,17,17], 'Ξ': [31,0,0,14,0,0,31],
   'Σ': [31,16,8,4,8,16,31],
-  // Serbian, Macedonian, Bulgarian and Russian capitals missing from the Ukrainian set
+  // Serbian, Macedonian, Bulgarian and Russian capitals that the Ukrainian set does not have.
   'Ђ': [30,8,14,9,9,9,10], 'Ћ': [30,8,14,9,9,9,9], 'Љ': [28,20,20,22,21,21,22], 'Њ': [20,20,20,30,21,21,22],
   'Џ': [17,17,17,17,17,31,4], 'Ѓ': [2,0,31,16,16,16,16], 'Ќ': [2,0,17,18,28,18,17], 'Ъ': [24,8,8,14,9,9,14],
   'Ы': [17,17,17,29,21,21,29], 'Э': [14,17,1,15,1,17,14], 'Ё': [10,0,31,16,30,16,31],
-  // Armenian capitals U+0531-U+0556 (Լ Ս Տ Օ Փ are DOT_SAME_WORLD)
+  // Armenian capitals U+0531-U+0556 (Լ Ս Տ Օ Փ are in DOT_SAME_WORLD).
   'Ա': [18,18,18,18,18,19,13], 'Բ': [14,17,16,31,16,16,16], 'Գ': [12,18,18,15,2,2,2], 'Դ': [12,18,18,3,2,2,2],
   'Ե': [16,31,16,16,17,17,14], 'Զ': [14,17,17,15,2,31,17], 'Է': [16,16,30,16,16,31,1], 'Ը': [14,17,17,16,16,16,31],
   'Թ': [14,17,23,21,18,16,16], 'Ժ': [2,2,31,18,18,18,12], 'Ի': [16,16,22,25,17,16,16], 'Խ': [16,16,29,21,21,18,16],
@@ -26,7 +31,7 @@ export const FONT_5X7_WORLD: Record<string, readonly number[]> = {
   'Պ': [14,21,21,21,1,1,1], 'Ջ': [14,17,17,10,4,31,17], 'Ռ': [12,18,18,19,18,18,18], 'Վ': [2,2,18,18,14,2,3],
   'Ր': [14,17,17,16,16,16,16], 'Ց': [14,17,14,1,1,17,14], 'Ւ': [16,16,24,20,18,17,16], 'Ք': [14,9,9,14,31,8,8],
   'Ֆ': [12,20,14,5,5,6,31],
-  // Georgian Mkhedruli U+10D0-U+10F0, no case, full height
+  // Georgian Mkhedruli U+10D0-U+10F0: no case, full height.
   'ა': [4,4,2,1,17,17,14], 'ბ': [8,4,14,17,17,17,14], 'გ': [12,18,2,14,17,17,14], 'დ': [10,21,21,17,14,8,7],
   'ე': [14,17,1,1,17,17,14], 'ვ': [14,17,1,6,17,17,14], 'ზ': [12,18,14,9,17,17,14], 'თ': [10,21,21,21,21,9,1],
   'ი': [14,17,17,17,17,17,17], 'კ': [4,2,4,2,1,17,14], 'ლ': [10,21,21,21,16,14,1], 'მ': [14,17,1,15,17,17,14],
@@ -36,7 +41,7 @@ export const FONT_5X7_WORLD: Record<string, readonly number[]> = {
   'შ': [26,5,1,15,17,17,14], 'ჩ': [12,18,20,22,25,17,17], 'ც': [18,17,17,18,17,17,14], 'ძ': [1,1,15,17,17,17,14],
   'წ': [27,22,16,30,17,17,14], 'ჭ': [4,31,20,28,1,17,14], 'ხ': [16,16,16,22,25,17,14], 'ჯ': [4,31,4,2,17,17,14],
   'ჰ': [12,2,6,2,1,17,14],
-  // Hebrew U+05D0-U+05EA: letters on rows 0-5, the finals ך ן ף ץ and ק drop to row 6
+  // Hebrew U+05D0-U+05EA: the letters are on rows 0-5; the finals ך ן ף ץ and ק go down to row 6.
   'א': [17,9,6,10,18,17,0], 'ב': [30,2,2,2,2,31,0], 'ג': [12,4,4,6,10,18,0], 'ד': [31,2,2,2,2,2,0],
   'ה': [31,1,17,17,17,17,0], 'ו': [12,4,4,4,4,4,0], 'ז': [14,4,4,4,4,4,0], 'ח': [31,9,9,9,9,9,0],
   'ט': [18,21,17,17,17,31,0], 'י': [12,4,4,0,0,0,0], 'ך': [30,1,1,1,1,1,1], 'כ': [30,1,1,1,1,30,0],
@@ -44,7 +49,7 @@ export const FONT_5X7_WORLD: Record<string, readonly number[]> = {
   'נ': [12,4,4,4,4,28,0], 'ס': [30,17,17,17,17,14,0], 'ע': [17,17,9,5,2,30,0], 'ף': [31,17,25,1,1,1,1],
   'פ': [30,17,25,1,1,31,0], 'ץ': [17,18,10,4,4,4,4], 'צ': [17,9,5,2,4,31,0], 'ק': [31,1,17,18,20,16,16],
   'ר': [30,1,1,1,1,1,0], 'ש': [21,21,21,21,18,28,0], 'ת': [30,9,9,9,9,25,0],
-  // Arabic isolated forms keyed by the base letter: baseline row 4, dots above rows 0-1, below row 6
+  // Arabic isolated forms, by the base letter: baseline on row 4, dots above on rows 0-1, below on row 6.
   'ء': [0,0,6,8,6,12,0], 'ا': [4,4,4,4,4,0,0], 'أ': [6,0,4,4,4,0,0], 'إ': [4,4,4,4,0,6,0], 'آ': [13,18,0,4,4,0,0],
   'ب': [0,0,0,17,31,0,4], 'ت': [0,10,0,17,31,0,0], 'ث': [4,10,0,17,31,0,0], 'ج': [0,0,28,8,16,18,15],
   'ح': [0,0,28,8,16,16,15], 'خ': [8,0,28,8,16,16,15], 'د': [0,0,4,2,30,0,0], 'ذ': [4,0,4,2,30,0,0],
@@ -54,7 +59,7 @@ export const FONT_5X7_WORLD: Record<string, readonly number[]> = {
   'ك': [1,1,13,17,31,0,0], 'ل': [1,1,1,17,17,14,0], 'م': [0,0,6,9,30,16,16], 'ن': [0,4,0,17,17,14,0],
   'ه': [0,4,10,21,14,0,0], 'و': [0,0,6,9,7,2,28], 'ؤ': [6,0,6,9,7,2,28], 'ى': [0,6,8,6,17,14,0],
   'ي': [6,8,6,17,14,0,10], 'ئ': [6,0,6,8,6,17,14], 'ة': [10,0,14,17,14,0,0],
-  // Tifinagh (IRCAM) for Standard Moroccan Tamazight; ⴳⵯ is ⴳ then the raised ⵯ (ⴹ ⵍ ⵔ are DOT_SAME_WORLD)
+  // Tifinagh (IRCAM) for Standard Moroccan Tamazight. ⴳⵯ is ⴳ, then the raised ⵯ (ⴹ ⵍ ⵔ are in DOT_SAME_WORLD).
   'ⴰ': [14,27,17,17,17,27,14], 'ⴱ': [14,17,17,31,17,17,14], 'ⴳ': [31,17,10,4,10,17,17], 'ⴷ': [4,4,10,10,17,17,17],
   'ⴻ': [14,14,0,31,0,14,14], 'ⴼ': [27,10,10,14,10,10,27], 'ⴽ': [31,18,20,24,20,18,17], 'ⵀ': [14,21,21,21,21,21,14],
   'ⵃ': [2,2,4,4,10,10,17], 'ⵄ': [4,4,4,31,17,17,17], 'ⵅ': [21,21,14,4,10,17,17], 'ⵇ': [31,18,20,20,24,16,31],
@@ -64,7 +69,7 @@ export const FONT_5X7_WORLD: Record<string, readonly number[]> = {
   'ⵡ': [17,17,17,17,17,17,31], 'ⵢ': [3,28,8,4,2,4,24], 'ⵣ': [21,21,14,4,14,21,21], 'ⵥ': [21,14,4,31,4,14,21],
   'ⵯ': [17,17,14,0,0,0,0]
 };
-/** Letters drawn exactly like an existing FONT_5X7 Latin or Cyrillic glyph */
+/** Letters that are drawn the same as a FONT_5X7 Latin or Cyrillic glyph, and that glyph. Why: no glyph is drawn two times. */
 export const DOT_SAME_WORLD: Record<string, string> = {
   // Greek
   'Α': 'A', 'Β': 'B', 'Ε': 'E', 'Ζ': 'Z', 'Η': 'H', 'Ι': 'I', 'Κ': 'K', 'Μ': 'M', 'Ν': 'N', 'Ο': 'O', 'Ρ': 'P', 'Τ': 'T', 'Υ': 'Y', 'Χ': 'X', 'Γ': 'Г', 'Π': 'П', 'Φ': 'Ф',

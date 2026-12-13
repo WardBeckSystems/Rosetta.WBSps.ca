@@ -1,24 +1,31 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * The languages of the Rosetta Stone and the countries each is spoken in (user, 2026-12-06: the EBU list, "I would
- * like each of these to be a part of the URL"). Every language-country pair is an address: xtm.wbsps.ca/fr-CA,
+ * The languages of the Rosetta Stone and the countries where each is spoken (user, 2026-12-06: the EBU list, "I would
+ * like each of these to be a part of the URL"). Each language-country pair is an address: xtm.wbsps.ca/fr-CA,
  * /de-CH, /ar-EG … (public/.htaccess serves the app there; web/rosetta.ts reads and writes it).
  *
- * The MXL logo pushed again steps through CYCLE (below), the EBU five; the rest by their address. The next language is taken in the same
- * country when it is spoken there (en-CA → fr-CA, fr-CH → de-CH, it-CH → … → rm-CH), else in its home country.
+ * A second push of the MXL logo steps through CYCLE (below), the EBU five. The other languages open by their address.
+ * The next language is in the same country when it is spoken there (en-CA → fr-CA, fr-CH → de-CH, it-CH → … →
+ * rm-CH), else in its home country.
+ *
+ * Why a separate file: the list is data, and tools/check-rosetta.mjs reads it as text (keep the format of each
+ * entry). Used by: rosetta.ts.
  */
 
+/** One language: its code, its English name, its countries, and its direction. */
 export interface Language {
   code: string;
-  /** its name in English (the URL list, the guide) */
+  /** Its name in English (the URL list, the guide). */
   en: string;
-  /** the countries it is spoken in, home first */
+  /** The countries where it is spoken, home country first. */
   countries: string[];
+  /** True when it is written right to left. */
   rtl?: boolean;
 }
 
+/** The 43 languages of the EBU list. Why: each is an address of the console. */
 export const LANGUAGES: Language[] = [
-  // the first five, as they were (rosetta.json holds their words; the rest are rosetta/<code>.json)
+  // The first five, as they were (rosetta.json holds their words; the others are rosetta/<code>.json).
   { code: 'en', en: 'English', countries: ['CA', 'GB', 'IE', 'MT'] },
   { code: 'fr', en: 'French', countries: ['FR', 'BE', 'CA', 'LU', 'MC', 'CH'] },
   { code: 'de', en: 'German', countries: ['DE', 'AT', 'BE', 'LU', 'CH'] },
@@ -64,12 +71,14 @@ export const LANGUAGES: Language[] = [
   { code: 'tr', en: 'Turkish', countries: ['TR', 'CY'] },
 ];
 
+/** The codes of the languages. */
 export const LANG_CODES = LANGUAGES.map((l) => l.code);
 /** A locale: a language in a country (fr-CA). */
 export interface Locale { lang: string; country: string }
+/** Gives the tag of a locale: "fr-CA". */
 export const tagOf = (l: Locale) => `${l.lang}-${l.country}`;
 
-/** "fr-ca", "FR-CA", "fr" (the old setting) → the locale, or null when it is not one of ours */
+/** Reads "fr-ca", "FR-CA" or "fr" (the old setting) as a locale. Gives null when it is not one of ours. A country where the language is not spoken becomes its home country. */
 export function parseLocale(s: string | null | undefined): Locale | null {
   const m = /^([a-z]{2,3})(?:[-_]([a-z]{2}))?$/i.exec(s ?? '');
   if (!m) return null;
@@ -79,24 +88,29 @@ export function parseLocale(s: string | null | undefined): Locale | null {
   return { lang: L.code, country: L.countries.includes(c) ? c : L.countries[0]! };
 }
 
-/** the next language after this one, in the same country when it is spoken there */
-/** The languages the MXL logo steps through (user, 2026-12-06: "EBU 5 only"): the ones whose tooltips read as whole
- *  sentences. The others are shown by their address (/es-ES …); from one of them the logo goes back to English. */
+/**
+ * The languages that the MXL logo steps through (user, 2026-12-06: "EBU 5 only"): the languages whose tooltips have
+ * whole sentences. The others open by their address (/es-ES …). From one of them, the logo goes back to English.
+ */
 export const CYCLE = ['en', 'fr', 'de', 'nl', 'uk'];
+/** Gives the next language after this one in CYCLE, in the same country when it is spoken there. Why: a push of the MXL logo. */
 export function nextLocale(cur: Locale): Locale {
   const i = CYCLE.indexOf(cur.lang);
   const L = LANGUAGES.find((x) => x.code === CYCLE[(i + 1) % CYCLE.length])!;
   return { lang: L.code, country: L.countries.includes(cur.country) ? cur.country : L.countries[0]! };
 }
 
-/** A locale at the end of the page's path (/fr-CA, /XTM/fr-CA/) and the path without it. */
+/** Finds a locale at the end of the path of the page (/fr-CA, /XTM/fr-CA/). */
 export const LOCALE_PATH = /\/([a-z]{2,3}-[a-z]{2})\/?$/i;
+/** Gives the locale in the address of the page, or null. Why: an address with a locale opens in that language. */
 export function pathLocale(): Locale | null {
   const m = LOCALE_PATH.exec(location.pathname);
   return m ? parseLocale(m[1]) : null;
 }
-/** The app's own folder when the page is the console itself (root, index.html or a locale); null on a page of its
- *  own (/M494.3, /tcr), whose address is left as it is. */
+/**
+ * Gives the folder of the app when the page is the console (root, index.html or a locale). Gives null on a page of its
+ * own (/M494.3, /tcr). Why: the address of such a page must not change.
+ */
 export function appFolder(): string | null {
   const p = location.pathname;
   const m = LOCALE_PATH.exec(p);

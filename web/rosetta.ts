@@ -1,81 +1,101 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * The Rosetta Stone (user, 2026-12-06: "MXL every time you press the MXL logo all the text should change languages
- * … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like this EBU languages to cover a list of words like a
- * rosetta stone"): rosetta.json, every word of the console beside its French, German, Dutch and Ukrainian.
+ * The Rosetta Stone: the engine that shows the console in another language. rosetta.json holds each word of the
+ * console; rosetta/<code>.json holds each language.
  *
- * In the MXL theme the MXL logo pushed again turns the language: English → Français → Deutsch → Nederlands →
- * Українська → English (index.html switchOrCycleTab). Coming into MXL from another theme starts in English (a logo
- * push is a full reset); the other themes are always English.
+ * Why: the user asked for it (user, 2026-12-06: "MXL every time you press the MXL logo all the text should change
+ * languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like this EBU languages to cover a list of words
+ * like a rosetta stone").
  *
- * Word by word, the longest phrase first, the case of the original kept (KEY LABELS stay capitals). Everything the
- * page shows: its text, titles and aria labels (a MutationObserver keeps up as views draw), the canvases' text
- * (fillText / strokeText / measureText) and the dot-matrix screens (dot-matrix.ts calls rosettaDots). The English is
- * kept beside each node, so English comes back exactly.
+ * In the MXL theme, a second push of the MXL logo changes the language: English → Français → Deutsch → Nederlands →
+ * Українська → English (index.html switchOrCycleTab). A change into MXL from another theme starts in English (a push
+ * of the logo is a full reset). The other themes are always English.
  *
- * Every language of the EBU list (web/locales.ts), each in each country it is spoken in, is an address (user,
- * 2026-12-06: "I would like each of these to be a part of the URL"): xtm.wbsps.ca/fr-CA opens MXL in French, and each
+ * The engine works word by word, the longest phrase first, and keeps the case of the original (KEY LABELS stay
+ * capitals). It changes all that the page shows: its text, titles and aria labels (a MutationObserver follows the
+ * views as they draw), the text of the canvases (fillText / strokeText / measureText) and the dot-matrix screens
+ * (dot-matrix.ts calls rosettaDots). It keeps the English of each node, so English comes back exactly.
+ *
+ * Each language of the EBU list (web/locales.ts), in each country where it is spoken, is an address (user,
+ * 2026-12-06: "I would like each of these to be a part of the URL"). xtm.wbsps.ca/fr-CA opens MXL in French, and each
  * push of the logo writes the language shown into the address (English with no country of its own is the bare
- * address). rosetta.json is the English; every language is rosetta/<code>.json (its words by their English, and
- * for the EBU five the tooltips as whole sentences), loaded when first shown. A word a language's file lacks (a new one) stays in English. Arabic and Hebrew are written right
- * to left inside their own text (the console's layout stays as it is); on dot-matrix screens they run right to left.
+ * address). rosetta.json is the English. Each language is rosetta/<code>.json (its words by their English, and for
+ * the EBU five the tooltips as whole sentences), loaded when it first shows. A word that the file of a language does
+ * not have (a new word) stays in English. Arabic and Hebrew are written right to left inside their own text (the
+ * layout of the console does not change). On dot-matrix screens they go right to left.
+ *
+ * The file is not split: the translation, the page walker, the canvas patch and the language change share the same
+ * module state (the language shown, the word maps, the caches).
+ *
+ * Used by: src/app.ts (initRosetta), src/views/xtm/lib/dot-matrix.ts and dot-name.ts (rosettaDots),
+ * src/modules/foot-title.ts (englishText), src/views/pipeline-graph.ts, src/app/testimonials.ts.
  */
 import { LANGUAGES, appFolder, nextLocale, parseLocale, pathLocale, tagOf, type Locale } from './locales';
 
+/** A language code. */
 export type Lang = string;
-/** the language alone, for the Rosetta guide (rosetta.html); the locale (fr-CA) beside it */
+/** The storage keys: the language alone, for the Rosetta guide (rosetta.html), and the locale (fr-CA). */
 const KEY = 'xtm.lang';
 const KEY_LOCALE = 'xtm.locale';
 
-/** the English: every word and phrase of the console */
+/** The English of rosetta.json: each word and phrase of the console. */
 interface Doc {
   words: (Record<Lang, string> & { exact?: boolean; name?: boolean })[];
 }
-/** a language of its own file: its name, its words by their English and (the EBU five) the tooltips as whole
- *  sentences by their English, each number a # put back in order: read as sentences, not word by word */
+/**
+ * The file of a language: its name, its words by their English, and (for the EBU five) the tooltips as whole sentences
+ * by their English. Each number is a # that is put back in order. Why: a sentence reads better than word by word.
+ */
 interface LangFile { code: string; name: string; dir?: 'ltr' | 'rtl'; words: Record<string, string>; sentences?: Record<string, string> }
 let doc: Doc | null = null;
 const files = new Map<string, LangFile>();
 const EN: Locale = { lang: 'en', country: 'CA' };
-/** the locale chosen: the address's (/fr-CA) first, else the one this browser last turned to */
+/** The locale chosen: the locale of the address (/fr-CA) first, else the last locale of this browser. */
 let chosen: Locale = pathLocale() ?? (() => {
   try { return parseLocale(localStorage.getItem(KEY_LOCALE) ?? localStorage.getItem(KEY)) ?? EN; } catch { return EN; }
 })();
-/** what is shown: the chosen language in MXL, English elsewhere (or until the list has loaded) */
+/** The language shown: the chosen language in MXL, else English (also until the list has loaded). */
 let lang: Lang = 'en';
 let country = 'CA';
 let re: RegExp | null = null;
 const exact = new Map<string, Record<Lang, string>>();
 const anyCase = new Map<string, Record<Lang, string>>();
 const cache = new Map<string, string>();
-/** names in capitals: the name entries again, by their capitals form */
+/** The names again, by their form in capitals. */
 const shout = new Map<string, Doc['words'][number]>();
 const NUM = /\d+(?:\.\d+)?/g;
-/** a word in the language shown, from the language's file */
+/** Gives a word in the language shown, from the file of the language. */
 const wordIn = (w: Record<Lang, string>): string | undefined => {
   const t = files.get(lang)?.words[w.en!];
-  // Swiss and Liechtenstein German write ss for ß
+  // Swiss and Liechtenstein German write ss for ß.
   return t !== undefined && lang === 'de' && (country === 'CH' || country === 'LI') ? t.replace(/ß/g, 'ss') : t;
 };
+/** Tells if a language is written right to left. */
 const isRtl = (l: string) => !!LANGUAGES.find((x) => x.code === l)?.rtl;
 
+/** Tells if the MXL theme shows. */
 const isMxl = () => document.body?.classList.contains('theme-mxl') ?? false;
+/** Escapes text for a RegExp. */
 const escRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+/** Makes the word maps and the one RegExp of all words, longest first. Why: one pass of the RegExp finds each phrase. */
 function build(d: Doc): void {
   for (const w of d.words) (w.en === w.en.toLowerCase() && !w.exact ? anyCase : exact).set(w.en, w);
-  // a name in capitals (BLUETOOTH, MICROCOM) is the same name
+  // A name in capitals (BLUETOOTH, MICROCOM) is the same name.
   for (const w of d.words) if (w.name && w.en !== w.en.toUpperCase()) shout.set(w.en.toUpperCase(), w);
   const keys = d.words.map((w) => w.en).sort((a, b) => b.length - a.length).map(escRe);
-  // a whole word, not part of a name joined by . - _ / @ (APK.audio, Ward-Beck.ca, wbs-coms-line1 stay as they are)
+  // A whole word, not part of a name joined by . - _ / @ (APK.audio, Ward-Beck.ca, wbs-coms-line1 do not change).
   re = new RegExp(`(?<![\\p{L}\\p{N}._/@-])(?:${keys.join('|')})(?![\\p{L}\\p{N}_/@-]|\\.[\\p{L}\\p{N}])`, 'giu');
 }
 
-// Georgian has no capitals on screen (its Mtavruli capitals are display letters few fonts carry)
+/** Gives the text in upper case for the language shown. Georgian has no capitals on the screen (few fonts have its Mtavruli capitals). */
 const upper = (s: string) => (lang === 'ka' ? s : s.toLocaleUpperCase(lang));
-/** Every translation made, back to its English (any language): text the app copies from a translated label (a
- *  footer key's name, a picker's aria-label) comes back here as English, never as the language it was read in. */
+/**
+ * Each translation made, back to its English (any language). Why: text that the app copies from a translated label
+ * (the name of a footer key, the aria-label of a pick) comes back here as English, never in the language it was read in.
+ */
 const back = new Map<string, string>();
+/** Gives the English of a translation made, or the text as it is. */
 function toEnglish(s: string): string {
   const e = back.get(s);
   if (e !== undefined) return e;
@@ -84,6 +104,7 @@ function toEnglish(s: string): string {
   if (l === undefined) return s;
   return s === s.toLocaleUpperCase() ? l.toUpperCase() : l;
 }
+/** Keeps a translation and its English (max. 60000, then it starts again). */
 function remember(en: string, out: string): void {
   if (out === en) return;
   if (back.size > 60000) back.clear();
@@ -91,22 +112,22 @@ function remember(en: string, out: string): void {
   if (out.length >= 4) back.set(out.toLocaleLowerCase(), en);
 }
 
-/** one string, in the language shown */
+/** Gives one string in the language shown: a whole sentence when the language has it, else word by word. Why: each text of the page, canvas and screen goes through here. */
 export function rosetta(s: string): string {
   if (s && back.size) s = toEnglish(s);
   if (lang === 'en' || !re || !s || !/\p{L}{2}/u.test(s)) return s;
   const hit = cache.get(s);
   if (hit !== undefined) return hit;
-  // a whole sentence first (a tooltip), its numbers put back in the order they came
+  // A whole sentence first (a tooltip), with its numbers put back in their order.
   const whole = files.get(lang)?.sentences?.[s.replace(NUM, '#')];
   let out: string;
   if (whole) {
     const nums = s.match(NUM) ?? [];
     let k = 0;
     out = whole.replace(/#/g, () => nums[k++] ?? '#');
-    // in a language of other letters (Ukrainian) every Latin word left in it (a stream's name, Bit Spitter) goes
-    // through the word list too; in a Latin one only the key names left in English capitals (LINE, TALK), so the
-    // tooltip says what the key says and a French or German word is never read as English
+    // In a language of other letters (Ukrainian), each Latin word left in it (the name of a stream, Bit Spitter) also
+    // goes through the word list. In a Latin language, only the key names left in English capitals (LINE, TALK) do.
+    // Thus the tooltip says what the key says, and a French or German word is never read as English.
     out = otherLetters()
       ? byWord(out)
       : out.replace(/(?<![\p{L}\p{N}._/@-])[A-Z]{2,}(?![\p{L}\p{N}_/@-])/gu, (m) => {
@@ -121,16 +142,17 @@ export function rosetta(s: string): string {
   return out;
 }
 
-/** the language shown is written in other letters than Latin (its own name tells: Українська) */
+/** Tells if the language shown is written in letters that are not Latin (its own name tells: Українська). */
 const otherLetters = () => /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u.test(files.get(lang)?.name ?? '');
 
-/** word by word (the longest phrase first), each in the original's case */
-// data inside a sentence stays as typed: a JSON body, an HTTP method before its path (the TAP's log lines)
+/** Data in a sentence stays as typed: a JSON body, an HTTP method before its path (the log lines of the TAP). */
 const AS_TYPED = /(\{[^{}]*"[^{}]*\}|\b(?:GET|POST|PUT|PATCH|DELETE|OPTIONS|HEAD)(?= \/))/;
+/** Translates word by word (the longest phrase first), each in the case of the original, but not the data in it. */
 function byWord(s: string): string {
   if (AS_TYPED.test(s)) return s.split(AS_TYPED).map((part, i) => (i % 2 ? part : part && byWord1(part))).join('');
   return byWord1(s);
 }
+/** Translates one part with no data word by word. */
 function byWord1(s: string): string {
   let gone = false;
   let out = s.replace(re!, (m) => {
@@ -138,45 +160,49 @@ function byWord1(s: string): string {
     if (!w) return m;
     const t = wordIn(w);
     if (t === undefined) return m;
-    if (t === '') { gone = true; return ''; } // a word the language does without (Ukrainian has no "the")
+    if (t === '') { gone = true; return ''; } // A word that the language does not use (Ukrainian has no "the").
     if (m.length > 1 && m === m.toUpperCase()) return upper(t);
     if (m[0] !== m[0]!.toLowerCase()) return upper(t[0]!) + t.slice(1);
     return t;
   });
   if (gone) out = out.replace(/(\S) {2,}(?=\S)/g, '$1 ').replace(/^ (?=\S)/, '');
-  // Ukrainian: a name not in the list (a maker's name from the PTP vendor list: Presonus) spelt in Cyrillic
+  // Ukrainian: a name that is not in the list (the name of a maker from the PTP vendor list: Presonus) is spelt in Cyrillic.
   if (lang === 'uk') out = out.replace(/(?<![\p{L}\p{N}._/@+-])[A-Z][a-z]{2,}(?![\p{L}\p{N}_/@+-]|\.[\p{L}\p{N}])/gu, cyrillic);
   return out;
 }
 
-/** a Latin name in Ukrainian letters, by its sounds (user, 2026-12-06: "Transliterate in Ukrainian") */
+/** The sounds of a Latin name and their Ukrainian letters (user, 2026-12-06: "Transliterate in Ukrainian"). */
 const SOUNDS: [RegExp, string][] = [
   [/sch/g, 'ш'], [/sh/g, 'ш'], [/ch/g, 'ч'], [/th/g, 'т'], [/ph/g, 'ф'], [/ck/g, 'к'], [/qu/g, 'кв'], [/oo/g, 'у'], [/ee/g, 'і'],
   [/ea/g, 'і'], [/ou/g, 'ау'], [/c(?=[eiy])/g, 'с'], [/ge(?=[aeiou]|$)/g, 'дже'], [/x/g, 'кс'], [/j/g, 'дж'], [/w/g, 'в'],
   [/y$/g, 'і'], [/(?<=[aeiou])y/g, 'й'], [/ye/g, 'є'], [/yu/g, 'ю'], [/ya/g, 'я'],
 ];
+/** The Ukrainian letter of each Latin letter that is left. */
 const LETTER: Record<string, string> = {
   a: 'а', b: 'б', c: 'к', d: 'д', e: 'е', f: 'ф', g: 'г', h: 'х', i: 'і', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о', p: 'п',
   q: 'к', r: 'р', s: 'с', t: 'т', u: 'у', v: 'в', y: 'и', z: 'з',
 };
+/** Gives a Latin name in Ukrainian letters, by its sounds. */
 function cyrillic(w: string): string {
-  if (!/[aeiouy]/.test(w.slice(1))) return w; // a channel's name (Lrs, Rrs), not a word
+  if (!/[aeiouy]/.test(w.slice(1))) return w; // The name of a channel (Lrs, Rrs), not a word.
   let t = w.toLowerCase();
   for (const [re, c] of SOUNDS) t = t.replace(re, c);
   t = t.replace(/[a-z]/g, (ch) => LETTER[ch] ?? ch);
   return t[0]!.toUpperCase() + t.slice(1);
 }
 
-// ───── the page: text nodes and the attributes a reader sees ─────
+// ───── The page: text nodes and the attributes that a reader sees ─────
+/** The attributes that are translated. */
 const ATTRS = ['title', 'aria-label', 'placeholder', 'alt'] as const;
-/** each node's English, and what was last written over it (anything else there now is new English from the app) */
+/** The English of each node, and the last text written on it (other text there now is new English from the app). */
 const textEn = new WeakMap<Text, string>();
 const textOut = new WeakMap<Text, string>();
 const attrEn = new WeakMap<Element, Map<string, string>>();
 const attrOut = new WeakMap<Element, Map<string, string>>();
-// <code> is left as typed (commands); a <pre> map or table is words like any other (the MIDI map)
+/** What is not translated. <code> stays as typed (commands). A <pre> map or table is words as all others (the MIDI map). */
 const SKIP = 'script,style,textarea,input,code,[contenteditable],.notranslate';
 
+/** Translates one text node, and keeps its English. */
 function doText(n: Text): void {
   const p = n.parentElement;
   if (!p || p.closest(SKIP)) return;
@@ -188,6 +214,7 @@ function doText(n: Text): void {
   if (out !== v) n.nodeValue = out;
 }
 
+/** Translates one attribute, and keeps its English. */
 function doAttr(el: Element, a: string): void {
   const v = el.getAttribute(a);
   if (v == null) return;
@@ -200,6 +227,7 @@ function doAttr(el: Element, a: string): void {
   if (out !== v) el.setAttribute(a, out);
 }
 
+/** Translates each text node and attribute below `root`. */
 function doTree(root: Node): void {
   if (root.nodeType === Node.TEXT_NODE) { doText(root as Text); return; }
   if (!(root instanceof Element) && root !== document) return;
@@ -215,8 +243,11 @@ function doTree(root: Node): void {
   }
 }
 
-/** An element's text as the app wrote it, in English, whatever the page shows now (for code that reads the page's
- *  own text back to lay it out again, src/modules/foot-title.ts: reading the translation would keep it). */
+/**
+ * Gives the text of an element as the app wrote it, in English, whatever the page shows now.
+ * Why: code that reads the text of the page back to lay it out again (src/modules/foot-title.ts) must not keep the
+ * translation.
+ */
 export function englishText(el: Element): string {
   let out = '';
   const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
@@ -228,6 +259,7 @@ export function englishText(el: Element): string {
   return out;
 }
 
+/** Translates new text, changed text and changed attributes while a language other than English shows. */
 const watcher = new MutationObserver((recs) => {
   for (const r of recs) {
     if (r.type === 'characterData') doText(r.target as Text);
@@ -236,54 +268,61 @@ const watcher = new MutationObserver((recs) => {
   }
 });
 
-// ───── canvases: their text drawn in the language shown ─────
+// ───── Canvases: their text is drawn in the language shown ─────
 for (const proto of [globalThis.CanvasRenderingContext2D?.prototype, (globalThis as any).OffscreenCanvasRenderingContext2D?.prototype]) {
   if (!proto) continue;
   for (const f of ['fillText', 'strokeText', 'measureText'] as const) {
     const orig = (proto as any)[f];
     if (typeof orig !== 'function') continue;
     (proto as any)[f] = function (this: CanvasRenderingContext2D, t: unknown, ...a: unknown[]) {
-      // a canvas left to inherit its direction makes Chrome restyle the page before each text it draws (XTM#70): the
-      // language's direction given it once, the same direction it would have inherited
+      // A canvas that inherits its direction makes Chrome restyle the page before each text that it draws (XTM#70).
+      // Thus give it the direction of the language one time: the same direction that it would inherit.
       if (this.direction === 'inherit') this.direction = isRtl(lang) ? 'rtl' : 'ltr';
       return orig.call(this, lang === 'en' || typeof t !== 'string' ? t : rosetta(t), ...a);
     };
   }
 }
 
-/** A dot-matrix screen's text: translated, kept to the cells it had (dot-matrix.ts folds what the font lacks). */
+/** Gives the text of a dot-matrix screen, translated, padded to the cells it had (dot-matrix.ts folds what the font does not have). Why: dot-matrix.ts calls it for each screen. */
 export function rosettaDots(s: string): string {
   if (lang === 'en') return s;
   const t = rosetta(s);
   if (t === s) return s;
-  // the whole translation, never cut: a longer one is drawn with smaller dots in the same width (dot-matrix.ts)
+  // The whole translation, never cut: a longer one is drawn with smaller dots in the same width (dot-matrix.ts).
   let fit = upper(t);
   if (fit.length > s.length) fit = fit.trim();
   fit = fit.length < s.length ? fit.padEnd(s.length, ' ') : fit;
   return isRtl(lang) ? visual(fit) : fit;
 }
 
-/** Right-to-left text laid out for a screen drawn cell by cell from the left: the whole reversed, then each run of
- *  left-to-right characters (numbers, Latin names) turned back so it still reads forwards. */
+/**
+ * Gives right-to-left text for a screen that is drawn cell by cell from the left: all of it reversed, then each run of
+ * left-to-right characters (numbers, Latin names) reversed again, so that it still reads forwards.
+ */
 const visual = (s: string): string =>
   [...s].reverse().join('').replace(/[\p{N}\p{Script=Latin}][\p{N}\p{Script=Latin}.:%/+-]*/gu, (r) => [...r].reverse().join(''));
 
-// ───── turning it ─────
+// ───── The change of language ─────
+/** The listeners for a change of language. */
 const listeners = new Set<() => void>();
-/** Called when the language shown changes (views drawn from strings, canvases, may draw again). */
+/** Adds a listener for a change of the language shown. Why: views drawn from strings and canvases can draw again. */
 export const onLanguage = (fn: () => void) => { listeners.add(fn); };
 
-/** one change at a time, each reading the latest choice when its turn comes (quick pushes while the list loads) */
+/** One change at a time. Each change reads the latest choice when its turn comes (fast pushes while the list loads). */
 let queue: Promise<void> = Promise.resolve();
+/** Adds a change to the queue. */
 function show(): Promise<void> {
   queue = queue.then(apply, apply);
   return queue;
 }
 
+/** Gets a JSON file of the app. */
 const fetchJson = async (f: string) => (await fetch(`${import.meta.env.BASE_URL}${f}`, { cache: 'no-cache' })).json();
 
-/** The address names the locale shown: /fr-CA, or the bare address for English with no country of its own. A page
- *  of its own (/M494.3, /tcr) keeps its address. */
+/**
+ * Writes the locale shown into the address: /fr-CA, or the bare address for English with no country of its own. A
+ * page of its own (/M494.3, /tcr) keeps its address.
+ */
 function writeAddress(shown: Locale): void {
   const dir = appFolder();
   if (dir == null) return;
@@ -293,6 +332,7 @@ function writeAddress(shown: Locale): void {
   if (path !== location.pathname) history.replaceState(history.state, '', `${path}${location.search}${location.hash}`);
 }
 
+/** Loads the words when needed, writes the address, and shows the page in the language that must show now. */
 async function apply(): Promise<void> {
   if (isMxl() && chosen.lang !== 'en') {
     try {
@@ -314,26 +354,28 @@ async function apply(): Promise<void> {
   const name = files.get(lang)?.name ?? 'English';
   if (btn) btn.dataset.lang = lang, btn.setAttribute('aria-description', name);
   listeners.forEach((f) => f());
-  window.dispatchEvent(new Event('resize')); // canvases and dot-matrix screens draw again
+  window.dispatchEvent(new Event('resize')); // The canvases and dot-matrix screens draw again.
 }
 
-/** The MXL logo pushed again: the next language. */
+/** Chooses a locale, keeps it in this browser, and shows it. */
 function choose(l: Locale): void {
   chosen = l;
   try { localStorage.setItem(KEY, l.lang); localStorage.setItem(KEY_LOCALE, tagOf(l)); } catch { /* private mode */ }
   void show();
 }
+/** A second push of the MXL logo: the next language. */
 export function cycleLanguage(): void { choose(nextLocale(chosen)); }
-/** Into MXL from another theme: English, as it starts (in the country the address had). */
+/** A change into MXL from another theme: English, as at the start. */
 export function resetLanguage(): void { choose({ lang: 'en', country: EN.country }); }
-/** A locale by its tag (fr-CA), as the address would carry it. */
+/** Chooses a locale by its tag (fr-CA), as the address has it. */
 export function setLocale(tag: string): void { const l = parseLocale(tag); if (l) choose(l); }
 
+/** Starts the Rosetta Stone: the window functions for index.html, the theme watcher, and the first show. Why: src/app.ts calls it one time. */
 export function initRosetta(): void {
   (window as any).cycleLanguage = cycleLanguage;
   (window as any).resetLanguage = resetLanguage;
   (window as any).setLocale = setLocale;
-  // the theme is a body class: leaving MXL is English, coming back the language chosen
+  // The theme is a body class. Out of MXL: English. Back in MXL: the language chosen.
   new MutationObserver(() => void show()).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   void show();
 }
