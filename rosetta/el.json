@@ -1470,7 +1470,9 @@
   "echo": "ηχώ",
   "crosstalk": "διαφωνία",
   "canceller": "καταστολέας",
-  "metadata": "μεταδεδομένα"
+  "metadata": "μεταδεδομένα",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "Δρομολόγηση: # Hz → ΓΡΑΜΜΗ #",

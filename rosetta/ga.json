@@ -1470,7 +1470,9 @@
   "echo": "macalla",
   "crosstalk": "croschaint",
   "canceller": "cealaitheoir",
-  "metadata": "meiteashonraí"
+  "metadata": "meiteashonraí",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz chuig LÍNE #",

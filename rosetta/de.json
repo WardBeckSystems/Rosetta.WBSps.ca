@@ -1470,7 +1470,9 @@
   "echo": "Echo",
   "crosstalk": "Übersprechen",
   "canceller": "Unterdrücker",
-  "metadata": "Metadaten"
+  "metadata": "Metadaten",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz auf LEITUNG #",

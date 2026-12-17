@@ -1470,7 +1470,9 @@
   "echo": "yankı",
   "crosstalk": "çapraz karışma",
   "canceller": "giderici",
-  "metadata": "meta veri"
+  "metadata": "meta veri",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → HAT #",

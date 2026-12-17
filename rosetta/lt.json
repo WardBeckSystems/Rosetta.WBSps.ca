@@ -1470,7 +1470,9 @@
   "echo": "aidas",
   "crosstalk": "skvarba",
   "canceller": "slopintuvas",
-  "metadata": "metaduomenys"
+  "metadata": "metaduomenys",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

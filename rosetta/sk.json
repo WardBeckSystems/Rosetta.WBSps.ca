@@ -1470,7 +1470,9 @@
   "echo": "ozvena",
   "crosstalk": "presluch",
   "canceller": "potláčač",
-  "metadata": "metaúdaje"
+  "metadata": "metaúdaje",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINKA #",

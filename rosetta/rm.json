@@ -1470,7 +1470,9 @@
   "echo": "eco",
   "crosstalk": "diafonia",
   "canceller": "annullader",
-  "metadata": "metadatas"
+  "metadata": "metadatas",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz a LINGIA #",

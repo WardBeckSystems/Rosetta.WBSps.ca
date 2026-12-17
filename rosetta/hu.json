@@ -1470,7 +1470,9 @@
   "echo": "visszhang",
   "crosstalk": "áthallás",
   "canceller": "kioltó",
-  "metadata": "metaadatok"
+  "metadata": "metaadatok",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → VONAL #",

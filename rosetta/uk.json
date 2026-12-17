@@ -1470,7 +1470,9 @@
   "echo": "відлуння",
   "crosstalk": "перехресні завади",
   "canceller": "придушувач",
-  "metadata": "метадані"
+  "metadata": "метадані",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "Маршрут: # Hz → ЛІНІЯ #",

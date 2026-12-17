@@ -1470,7 +1470,9 @@
   "echo": "echo",
   "crosstalk": "overspraak",
   "canceller": "onderdrukker",
-  "metadata": "metadata"
+  "metadata": "metadata",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz naar LIJN #",

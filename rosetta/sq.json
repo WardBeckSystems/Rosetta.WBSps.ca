@@ -1470,7 +1470,9 @@
   "echo": "jehonë",
   "crosstalk": "ndërfolje",
   "canceller": "anulues",
-  "metadata": "metadata"
+  "metadata": "metadata",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz te LINJË #",

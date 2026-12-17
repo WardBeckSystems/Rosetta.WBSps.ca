@@ -1470,7 +1470,9 @@
   "echo": "bergmál",
   "crosstalk": "víxlheyrsla",
   "canceller": "eyðir",
-  "metadata": "lýsigögn"
+  "metadata": "lýsigögn",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz í LÍNA #",

@@ -1470,7 +1470,9 @@
   "echo": "kaja",
   "crosstalk": "läbikoste",
   "canceller": "summutaja",
-  "metadata": "metaandmed"
+  "metadata": "metaandmed",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "Suuna # Hz → LIIN #",

@@ -1470,7 +1470,9 @@
   "echo": "exo",
   "crosstalk": "çarpaz təsir",
   "canceller": "ləğvedici",
-  "metadata": "metaməlumat"
+  "metadata": "metaməlumat",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → XƏTT #",

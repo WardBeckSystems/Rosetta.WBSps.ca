@@ -1470,7 +1470,9 @@
   "echo": "صدى",
   "crosstalk": "تداخل",
   "canceller": "مُلغٍ",
-  "metadata": "بيانات وصفية"
+  "metadata": "بيانات وصفية",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz إلى خط #",

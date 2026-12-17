@@ -1470,7 +1470,9 @@
   "echo": "eku",
   "crosstalk": "diafonija",
   "canceller": "kanċellatur",
-  "metadata": "metadata"
+  "metadata": "metadata",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz lejn LINJA #",

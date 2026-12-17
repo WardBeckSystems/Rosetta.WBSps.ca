@@ -1470,7 +1470,9 @@
   "echo": "ехо",
   "crosstalk": "преслушување",
   "canceller": "поништувач",
-  "metadata": "метаподатоци"
+  "metadata": "метаподатоци",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "Рута: # Hz → ЛИНИЈА #",

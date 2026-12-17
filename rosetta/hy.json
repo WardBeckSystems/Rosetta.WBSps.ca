@@ -1470,7 +1470,9 @@
   "echo": "արձագանք",
   "crosstalk": "փոխադարձ ազդեցություն",
   "canceller": "ճնշիչ",
-  "metadata": "մետատվյալներ"
+  "metadata": "մետատվյալներ",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz դեպի ԳԻԾ #",

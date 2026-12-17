@@ -1470,7 +1470,9 @@
   "echo": "ecou",
   "crosstalk": "diafonie",
   "canceller": "anulator",
-  "metadata": "metadate"
+  "metadata": "metadate",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz către LINIE #",

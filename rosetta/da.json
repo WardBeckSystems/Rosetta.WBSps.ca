@@ -1470,7 +1470,9 @@
   "echo": "ekko",
   "crosstalk": "krydstale",
   "canceller": "undertrykker",
-  "metadata": "metadata"
+  "metadata": "metadata",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz til LINJE #",

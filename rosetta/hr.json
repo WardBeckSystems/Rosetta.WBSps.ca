@@ -1470,7 +1470,9 @@
   "echo": "jeka",
   "crosstalk": "preslušavanje",
   "canceller": "poništavač",
-  "metadata": "metapodaci"
+  "metadata": "metapodaci",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

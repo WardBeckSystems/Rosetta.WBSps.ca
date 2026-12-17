@@ -1470,7 +1470,9 @@
   "echo": "הד",
   "crosstalk": "זליגה",
   "canceller": "מבטל",
-  "metadata": "מטא-נתונים"
+  "metadata": "מטא-נתונים",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz אל קו #",

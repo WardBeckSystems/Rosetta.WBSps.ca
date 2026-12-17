@@ -1470,7 +1470,9 @@
   "echo": "echo",
   "crosstalk": "przesłuch",
   "canceller": "tłumik",
-  "metadata": "metadane"
+  "metadata": "metadane",
+  "SAP": "SAP",
+  "MDS": "MDS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIA #",
