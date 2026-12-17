@@ -23,7 +23,7 @@ The XTM (Ward-Beck Systems) is a broadcast audio console in a web page: meters (
 - CARTS = broadcast cart machines / audio carts (jingles, spots played on keys), NOT cassettes. PL400 = cart player.
 - PARTY / PRTY = party line (an intercom line everyone shares). TB = talkback. IFB = interruptible foldback. CUE = cue feed. LINE = an intercom line. TURRET = an intercom/announcer key panel. MATRIX = intercom matrix.
 - DUCKER = an automatic level reducer: program dips (half way) while an interrupt/voice is heard. KEY = side-chain key input. SENS = sensitivity. GAIN, CEILING (limiter ceiling), FADE TIME.
-- GAP EQ = EQ at the tape head's gap resonance. weeds = the raw-audio circuit view on TC-R ("in the weeds").
+- GAP EQ = EQ at the tape head's gap resonance. weeds = the raw-audio circuit view on M752R ("in the weeds").
 - Peakiness = kurtosis of the samples (spiky vs smooth); Noisiness = how noise-like the signal is.
 - Banner-Free = without the browser's screen-sharing banner. OS Loopback = system audio loop-back.
 - Venue views (ARENA, STADIUM, STUDIO, GATHERING): risers, tiers (seating levels), podium, positions; floor position = pan, column height = level.
