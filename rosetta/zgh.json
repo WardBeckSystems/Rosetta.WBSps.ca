@@ -1470,7 +1470,11 @@
   "echo": "ⴰⵎⵔⴰⵔⴰ",
   "crosstalk": "ⴷⵢⴰⴼⵓⵏⵉ",
   "canceller": "ⴰⵎⵙⵙⵉⵜⵢ",
-  "metadata": "ⵎⵉⵜⴰⴷⴰⵜⴰ"
+  "metadata": "ⵎⵉⵜⴰⴷⴰⵜⴰ",
+  "SAP": "SAP",
+  "MDS": "MDS",
+  "DID NOT LOAD": "ⵓⵔ ⵉⵙⴰⵍⵉ",
+  "TRY AGAIN": "ⴰⵔⵎ ⴷⴰⵖ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ⴰⵣⵔⵉⴳ #",
