@@ -1472,7 +1472,9 @@
   "canceller": "anulues",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NUK U NGARKUA",
+  "TRY AGAIN": "PROVO PËRSËRI"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz te LINJË #",

@@ -1472,7 +1472,9 @@
   "canceller": "مُلغٍ",
   "metadata": "بيانات وصفية",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "لم يتم التحميل",
+  "TRY AGAIN": "أعد المحاولة"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz إلى خط #",

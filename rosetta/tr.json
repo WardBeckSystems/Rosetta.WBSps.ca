@@ -1472,7 +1472,9 @@
   "canceller": "giderici",
   "metadata": "meta veri",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "YÜKLENMEDİ",
+  "TRY AGAIN": "YENİDEN DENE"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → HAT #",

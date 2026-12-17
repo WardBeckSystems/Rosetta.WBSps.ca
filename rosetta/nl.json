@@ -1472,7 +1472,9 @@
   "canceller": "onderdrukker",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NIET GELADEN",
+  "TRY AGAIN": "PROBEER OPNIEUW"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz naar LIJN #",

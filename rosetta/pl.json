@@ -1472,7 +1472,9 @@
   "canceller": "tłumik",
   "metadata": "metadane",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NIE WCZYTANO",
+  "TRY AGAIN": "PONÓW PRÓBĘ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIA #",

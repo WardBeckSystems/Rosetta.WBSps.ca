@@ -1472,7 +1472,9 @@
   "canceller": "eyðir",
   "metadata": "lýsigögn",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "HLÓÐST EKKI",
+  "TRY AGAIN": "REYNA AFTUR"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz í LÍNA #",

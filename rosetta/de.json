@@ -1472,7 +1472,9 @@
   "canceller": "Unterdrücker",
   "metadata": "Metadaten",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NICHT GELADEN",
+  "TRY AGAIN": "NOCHMAL"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz auf LEITUNG #",

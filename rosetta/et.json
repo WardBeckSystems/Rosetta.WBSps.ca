@@ -1472,7 +1472,9 @@
   "canceller": "summutaja",
   "metadata": "metaandmed",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "EI LAADITUD",
+  "TRY AGAIN": "PROOVI UUESTI"
  },
  "sentences": {
   "# Hz to LINE #": "Suuna # Hz → LIIN #",

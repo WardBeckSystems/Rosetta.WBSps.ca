@@ -1472,7 +1472,9 @@
   "canceller": "מבטל",
   "metadata": "מטא-נתונים",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "לא נטען",
+  "TRY AGAIN": "נסה שוב"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz אל קו #",

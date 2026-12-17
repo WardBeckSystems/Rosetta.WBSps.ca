@@ -1472,7 +1472,9 @@
   "canceller": "ճնշիչ",
   "metadata": "մետատվյալներ",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "ՉԲԵՌՆՎԵՑ",
+  "TRY AGAIN": "ԿՐԿԻՆ ՓՈՐՁԵԼ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz դեպի ԳԻԾ #",

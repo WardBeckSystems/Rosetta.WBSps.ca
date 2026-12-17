@@ -1472,7 +1472,9 @@
   "canceller": "potlačovač",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NENAČTENO",
+  "TRY AGAIN": "ZKUSIT ZNOVU"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINKA #",

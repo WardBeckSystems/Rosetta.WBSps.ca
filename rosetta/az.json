@@ -1472,7 +1472,9 @@
   "canceller": "ləğvedici",
   "metadata": "metaməlumat",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "YÜKLƏNMƏDİ",
+  "TRY AGAIN": "YENİDƏN CƏHD ET"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → XƏTT #",

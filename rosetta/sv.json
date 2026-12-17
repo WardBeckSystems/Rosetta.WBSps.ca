@@ -1472,7 +1472,9 @@
   "canceller": "utsläckare",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "LADDADES INTE",
+  "TRY AGAIN": "FÖRSÖK IGEN"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz till LINJE #",

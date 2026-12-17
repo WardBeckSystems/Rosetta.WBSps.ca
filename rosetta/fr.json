@@ -1472,7 +1472,9 @@
   "canceller": "annuleur",
   "metadata": "métadonnées",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NON CHARGÉ",
+  "TRY AGAIN": "RÉESSAYER"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz vers LIGNE #",

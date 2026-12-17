@@ -1472,7 +1472,9 @@
   "canceller": "kanċellatur",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "MA TGĦABBIETX",
+  "TRY AGAIN": "ERĠA' PPROVA"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz lejn LINJA #",

@@ -1472,7 +1472,9 @@
   "canceller": "kioltó",
   "metadata": "metaadatok",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NEM TÖLTŐDÖTT BE",
+  "TRY AGAIN": "PRÓBÁLD ÚJRA"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → VONAL #",

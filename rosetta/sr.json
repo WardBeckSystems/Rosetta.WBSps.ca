@@ -1472,7 +1472,9 @@
   "canceller": "поништавач",
   "metadata": "метаподаци",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "НИЈЕ УЧИТАНО",
+  "TRY AGAIN": "ПОКУШАЈ ПОНОВО"
  },
  "sentences": {
   "# Hz to LINE #": "Рута: # Hz → ЛИНИЈА #",

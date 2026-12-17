@@ -1472,7 +1472,9 @@
   "canceller": "vaimennin",
   "metadata": "metatiedot",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "EI LATAUTUNUT",
+  "TRY AGAIN": "YRITÄ UUDELLEEN"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINJA #",

@@ -1472,7 +1472,9 @@
   "canceller": "poništavač",
   "metadata": "metapodaci",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NIJE UČITANO",
+  "TRY AGAIN": "POKUŠAJ PONOVO"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

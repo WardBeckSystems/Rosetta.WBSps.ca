@@ -1472,7 +1472,9 @@
   "canceller": "slopintuvas",
   "metadata": "metaduomenys",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NEĮKELTA",
+  "TRY AGAIN": "BANDYTI VĖL"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

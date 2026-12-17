@@ -1472,7 +1472,9 @@
   "canceller": "exstinctor",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NON ONERATUM",
+  "TRY AGAIN": "TEMPTA ITERUM"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz ad LINEAM #",

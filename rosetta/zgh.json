@@ -1472,7 +1472,9 @@
   "canceller": "ⴰⵎⵙⵙⵉⵜⵢ",
   "metadata": "ⵎⵉⵜⴰⴷⴰⵜⴰ",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "ⵓⵔ ⵉⵙⴰⵍⵉ",
+  "TRY AGAIN": "ⴰⵔⵎ ⴷⴰⵖ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ⴰⵣⵔⵉⴳ #",

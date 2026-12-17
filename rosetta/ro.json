@@ -1472,7 +1472,9 @@
   "canceller": "anulator",
   "metadata": "metadate",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NU S-A ÎNCĂRCAT",
+  "TRY AGAIN": "ÎNCEARCĂ DIN NOU"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz către LINIE #",

@@ -1472,7 +1472,9 @@
   "canceller": "annullader",
   "metadata": "metadatas",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "BETG CHARGIÀ",
+  "TRY AGAIN": "EMPRUVAR PUSPÈ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz a LINGIA #",

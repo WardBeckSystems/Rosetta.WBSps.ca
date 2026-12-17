@@ -1472,7 +1472,9 @@
   "canceller": "ჩამხშობი",
   "metadata": "მეტამონაცემები",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "არ ჩაიტვირთა",
+  "TRY AGAIN": "სცადე ისევ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ხაზი #",

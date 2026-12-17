@@ -1472,7 +1472,9 @@
   "canceller": "потискач",
   "metadata": "метаданни",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "НЕ СЕ ЗАРЕДИ",
+  "TRY AGAIN": "ОПИТАЙ ОТНОВО"
  },
  "sentences": {
   "# Hz to LINE #": "Маршрут: # Hz → ЛИНИЯ #",

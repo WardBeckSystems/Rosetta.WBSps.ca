@@ -1472,7 +1472,9 @@
   "canceller": "slāpētājs",
   "metadata": "metadati",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NAV IELĀDĒTS",
+  "TRY AGAIN": "MĒĢINI VĒLREIZ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LĪNIJA #",

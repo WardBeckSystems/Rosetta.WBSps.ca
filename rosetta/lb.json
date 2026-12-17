@@ -1472,7 +1472,9 @@
   "canceller": "Ënnerdrécker",
   "metadata": "Metadaten",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NET GELUEDEN",
+  "TRY AGAIN": "NACH EEMOL"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz op LEITUNG #",

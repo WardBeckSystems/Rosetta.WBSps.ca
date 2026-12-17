@@ -1472,7 +1472,9 @@
   "canceller": "undertrykker",
   "metadata": "metadata",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "IKKE INDLÆST",
+  "TRY AGAIN": "PRØV IGEN"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz til LINJE #",

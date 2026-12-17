@@ -1472,7 +1472,9 @@
   "canceller": "cealaitheoir",
   "metadata": "meiteashonraí",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "NÍOR LÓDÁLADH",
+  "TRY AGAIN": "TRIAIL ARÍS"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz chuig LÍNE #",

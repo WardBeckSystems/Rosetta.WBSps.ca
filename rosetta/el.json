@@ -1472,7 +1472,9 @@
   "canceller": "καταστολέας",
   "metadata": "μεταδεδομένα",
   "SAP": "SAP",
-  "MDS": "MDS"
+  "MDS": "MDS",
+  "DID NOT LOAD": "ΔΕΝ ΦΟΡΤΩΣΕ",
+  "TRY AGAIN": "ΔΟΚΙΜΗ ΞΑΝΑ"
  },
  "sentences": {
   "# Hz to LINE #": "Δρομολόγηση: # Hz → ΓΡΑΜΜΗ #",
