@@ -2256,6 +2256,7 @@
   "wbs-rack-m#b · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b · domain-wbs-dmf-# · пише вже #d · запис зупинено",
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · пише вже #d · запис зупинено",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · пише вже #d · запис зупинено",
-  "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · пише вже #d · запис зупинено"
+  "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · пише вже #d · запис зупинено",
+  "Skip to the view keys": "Перейти до клавіш видів"
  }
 }
