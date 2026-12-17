@@ -29,6 +29,7 @@ The XTM (Ward-Beck Systems) is a broadcast audio console in a web page: meters (
 - Venue views (ARENA, STADIUM, STUDIO, GATHERING): risers, tiers (seating levels), podium, positions; floor position = pan, column height = level.
 - PTP leader / Grandmaster = the clock master. Lo/Ro = left-only/right-only stereo downmix of 5.1; "fold" = downmix.
 - receiver / transmitter = network audio RX / TX.
+- SPRING / PLATE = the spring and the plate of an artificial reverberator. CROSSTALK CANCELLER = speakers heard as headphones. CAPTION = a closed caption (subtitle). LEARNING = the module is learning its setting. TARGET = the device under test.
 
 ## Lessons from a blind native review (apply them)
 - ring / MXL ring / TAP RING = a RING BUFFER: use the language's word for buffer / ring buffer, never a jewellery or geometric ring.
