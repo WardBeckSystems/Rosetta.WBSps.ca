@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "لم يتم التحميل",
-  "TRY AGAIN": "أعد المحاولة"
+  "TRY AGAIN": "أعد المحاولة",
+  "archive": "أرشيف",
+  "code": "الشفرة",
+  "back end": "الواجهة الخلفية",
+  "card edge": "حافة البطاقة",
+  "new module": "وحدة جديدة",
+  "not routed": "غير موجَّه",
+  "no meter": "لا يوجد مقياس",
+  "messages": "رسائل",
+  "not listed": "غير مدرج"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz إلى خط #",

@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NIET GELADEN",
-  "TRY AGAIN": "PROBEER OPNIEUW"
+  "TRY AGAIN": "PROBEER OPNIEUW",
+  "archive": "archief",
+  "code": "code",
+  "back end": "achterkant",
+  "card edge": "kaartrand",
+  "new module": "nieuwe module",
+  "not routed": "niet gerouteerd",
+  "no meter": "geen meter",
+  "messages": "berichten",
+  "not listed": "niet in de lijst"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz naar LIJN #",

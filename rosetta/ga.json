@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NÍOR LÓDÁLADH",
-  "TRY AGAIN": "TRIAIL ARÍS"
+  "TRY AGAIN": "TRIAIL ARÍS",
+  "archive": "cartlann",
+  "code": "cód",
+  "back end": "cúl",
+  "card edge": "ciumhais an chárta",
+  "new module": "modúl nua",
+  "not routed": "gan ródú",
+  "no meter": "gan mhéadar",
+  "messages": "teachtaireachtaí",
+  "not listed": "gan liostú"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz chuig LÍNE #",

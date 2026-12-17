@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NENAČÍTANÉ",
-  "TRY AGAIN": "SKÚSIŤ ZNOVA"
+  "TRY AGAIN": "SKÚSIŤ ZNOVA",
+  "archive": "archív",
+  "code": "kód",
+  "back end": "zadná strana",
+  "card edge": "hrana karty",
+  "new module": "nový modul",
+  "not routed": "nesmerované",
+  "no meter": "bez merača",
+  "messages": "správy",
+  "not listed": "nie je v zozname"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINKA #",

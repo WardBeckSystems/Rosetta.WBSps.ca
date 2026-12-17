@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NU S-A ÎNCĂRCAT",
-  "TRY AGAIN": "ÎNCEARCĂ DIN NOU"
+  "TRY AGAIN": "ÎNCEARCĂ DIN NOU",
+  "archive": "arhivă",
+  "code": "cod",
+  "back end": "partea din spate",
+  "card edge": "marginea plăcii",
+  "new module": "modul nou",
+  "not routed": "nerutat",
+  "no meter": "fără instrument de măsură",
+  "messages": "mesaje",
+  "not listed": "nu este în listă"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz către LINIE #",

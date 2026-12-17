@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "ΔΕΝ ΦΟΡΤΩΣΕ",
-  "TRY AGAIN": "ΔΟΚΙΜΗ ΞΑΝΑ"
+  "TRY AGAIN": "ΔΟΚΙΜΗ ΞΑΝΑ",
+  "archive": "αρχείο",
+  "code": "κώδικας",
+  "back end": "πίσω πλευρά",
+  "card edge": "άκρη κάρτας",
+  "new module": "νέα μονάδα",
+  "not routed": "χωρίς δρομολόγηση",
+  "no meter": "χωρίς μετρητή",
+  "messages": "μηνύματα",
+  "not listed": "εκτός λίστας"
  },
  "sentences": {
   "# Hz to LINE #": "Δρομολόγηση: # Hz → ΓΡΑΜΜΗ #",

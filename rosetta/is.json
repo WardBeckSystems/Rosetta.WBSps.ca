@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "HLÓÐST EKKI",
-  "TRY AGAIN": "REYNA AFTUR"
+  "TRY AGAIN": "REYNA AFTUR",
+  "archive": "safn",
+  "code": "kóði",
+  "back end": "bakhlið",
+  "card edge": "kortabrún",
+  "new module": "ný eining",
+  "not routed": "ekki beint",
+  "no meter": "enginn mælir",
+  "messages": "skilaboð",
+  "not listed": "ekki á lista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz í LÍNA #",

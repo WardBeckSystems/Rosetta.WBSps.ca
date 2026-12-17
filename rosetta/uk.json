@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "НЕ ЗАВАНТАЖЕНО",
-  "TRY AGAIN": "СПРОБУВАТИ ЗНОВУ"
+  "TRY AGAIN": "СПРОБУВАТИ ЗНОВУ",
+  "archive": "архів",
+  "code": "код",
+  "back end": "тильний бік",
+  "card edge": "край плати",
+  "new module": "новий модуль",
+  "not routed": "без маршруту",
+  "no meter": "немає вимірювача",
+  "messages": "повідомлення",
+  "not listed": "немає в списку"
  },
  "sentences": {
   "# Hz to LINE #": "Маршрут: # Hz → ЛІНІЯ #",

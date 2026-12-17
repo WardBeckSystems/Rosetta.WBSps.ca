@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NICHT GELADEN",
-  "TRY AGAIN": "NOCHMAL"
+  "TRY AGAIN": "NOCHMAL",
+  "archive": "Archiv",
+  "code": "Code",
+  "back end": "Rückseite",
+  "card edge": "Kartenrand",
+  "new module": "neues Modul",
+  "not routed": "nicht geroutet",
+  "no meter": "kein Messgerät",
+  "messages": "Meldungen",
+  "not listed": "nicht gelistet"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz auf LEITUNG #",

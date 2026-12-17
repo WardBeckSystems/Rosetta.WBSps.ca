@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NO CARGÓ",
-  "TRY AGAIN": "REINTENTAR"
+  "TRY AGAIN": "REINTENTAR",
+  "archive": "archivo",
+  "code": "código",
+  "back end": "parte trasera",
+  "card edge": "borde de la tarjeta",
+  "new module": "módulo nuevo",
+  "not routed": "sin enrutar",
+  "no meter": "sin medidor",
+  "messages": "mensajes",
+  "not listed": "no está en la lista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz a LÍNEA #",

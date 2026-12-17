@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NEM TÖLTŐDÖTT BE",
-  "TRY AGAIN": "PRÓBÁLD ÚJRA"
+  "TRY AGAIN": "PRÓBÁLD ÚJRA",
+  "archive": "archívum",
+  "code": "kód",
+  "back end": "hátoldal",
+  "card edge": "kártyaél",
+  "new module": "új modul",
+  "not routed": "nincs útvonal",
+  "no meter": "nincs mérő",
+  "messages": "üzenetek",
+  "not listed": "nincs a listán"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → VONAL #",

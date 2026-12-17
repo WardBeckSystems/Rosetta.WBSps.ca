@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NIJE UČITANO",
-  "TRY AGAIN": "POKUŠAJ PONOVNO"
+  "TRY AGAIN": "POKUŠAJ PONOVNO",
+  "archive": "arhiva",
+  "code": "kod",
+  "back end": "stražnja strana",
+  "card edge": "rub kartice",
+  "new module": "novi modul",
+  "not routed": "nije usmjereno",
+  "no meter": "nema mjerača",
+  "messages": "poruke",
+  "not listed": "nije na popisu"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NET GELUEDEN",
-  "TRY AGAIN": "NACH EEMOL"
+  "TRY AGAIN": "NACH EEMOL",
+  "archive": "Archiv",
+  "code": "Code",
+  "back end": "Récksäit",
+  "card edge": "Kaartekant",
+  "new module": "neie Modul",
+  "not routed": "net geroutet",
+  "no meter": "kee Messgerät",
+  "messages": "Messagen",
+  "not listed": "net gelëscht"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz op LEITUNG #",

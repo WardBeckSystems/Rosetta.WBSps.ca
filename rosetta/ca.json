@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NO S'HA CARREGAT",
-  "TRY AGAIN": "TORNA-HO A PROVAR"
+  "TRY AGAIN": "TORNA-HO A PROVAR",
+  "archive": "arxiu",
+  "code": "codi",
+  "back end": "part posterior",
+  "card edge": "vora de la targeta",
+  "new module": "mòdul nou",
+  "not routed": "sense encaminar",
+  "no meter": "sense mesurador",
+  "messages": "missatges",
+  "not listed": "no és a la llista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz cap a LÍNIA #",

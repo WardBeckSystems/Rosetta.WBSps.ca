@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "EI LATAUTUNUT",
-  "TRY AGAIN": "YRITÄ UUDELLEEN"
+  "TRY AGAIN": "YRITÄ UUDELLEEN",
+  "archive": "arkisto",
+  "code": "koodi",
+  "back end": "takapuoli",
+  "card edge": "kortin reuna",
+  "new module": "uusi moduuli",
+  "not routed": "ei reititetty",
+  "no meter": "ei mittaria",
+  "messages": "viestit",
+  "not listed": "ei luettelossa"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINJA #",

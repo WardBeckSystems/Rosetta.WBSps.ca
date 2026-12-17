@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "LADDADES INTE",
-  "TRY AGAIN": "FÖRSÖK IGEN"
+  "TRY AGAIN": "FÖRSÖK IGEN",
+  "archive": "arkiv",
+  "code": "kod",
+  "back end": "baksida",
+  "card edge": "kortkant",
+  "new module": "ny modul",
+  "not routed": "inte routad",
+  "no meter": "ingen mätare",
+  "messages": "meddelanden",
+  "not listed": "inte i listan"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz till LINJE #",

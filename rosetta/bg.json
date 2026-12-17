@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "НЕ СЕ ЗАРЕДИ",
-  "TRY AGAIN": "ОПИТАЙ ОТНОВО"
+  "TRY AGAIN": "ОПИТАЙ ОТНОВО",
+  "archive": "архив",
+  "code": "код",
+  "back end": "задна част",
+  "card edge": "ръб на платката",
+  "new module": "нов модул",
+  "not routed": "без маршрут",
+  "no meter": "няма измервател",
+  "messages": "съобщения",
+  "not listed": "не е в списъка"
  },
  "sentences": {
   "# Hz to LINE #": "Маршрут: # Hz → ЛИНИЯ #",

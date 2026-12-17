@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "NAV IELĀDĒTS",
-  "TRY AGAIN": "MĒĢINI VĒLREIZ"
+  "TRY AGAIN": "MĒĢINI VĒLREIZ",
+  "archive": "arhīvs",
+  "code": "kods",
+  "back end": "aizmugure",
+  "card edge": "kartes mala",
+  "new module": "jauns modulis",
+  "not routed": "nav maršrutēts",
+  "no meter": "nav mērītāja",
+  "messages": "ziņojumi",
+  "not listed": "nav sarakstā"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LĪNIJA #",

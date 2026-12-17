@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "ՉԲԵՌՆՎԵՑ",
-  "TRY AGAIN": "ԿՐԿԻՆ ՓՈՐՁԵԼ"
+  "TRY AGAIN": "ԿՐԿԻՆ ՓՈՐՁԵԼ",
+  "archive": "արխիվ",
+  "code": "կոդ",
+  "back end": "հետևի կողմ",
+  "card edge": "քարտի եզր",
+  "new module": "նոր մոդուլ",
+  "not routed": "չուղղորդված",
+  "no meter": "չափիչ չկա",
+  "messages": "հաղորդագրություններ",
+  "not listed": "ցանկում չկա"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz դեպի ԳԻԾ #",

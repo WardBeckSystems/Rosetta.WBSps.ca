@@ -1474,7 +1474,16 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "BETG CHARGIÀ",
-  "TRY AGAIN": "EMPRUVAR PUSPÈ"
+  "TRY AGAIN": "EMPRUVAR PUSPÈ",
+  "archive": "archiv",
+  "code": "code",
+  "back end": "part davos",
+  "card edge": "ur da la carta",
+  "new module": "nov modul",
+  "not routed": "betg dirigì",
+  "no meter": "nagin mesirader",
+  "messages": "messadis",
+  "not listed": "betg en la glista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz a LINGIA #",
