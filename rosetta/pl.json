@@ -1445,7 +1445,16 @@
   "OUTPUTS": "WYJŚCIA",
   "PROCESSORS": "PROCESORY",
   "SCIENCE": "NAUKA",
-  "kit": "zestaw"
+  "kit": "zestaw",
+  "archive": "archiwum",
+  "code": "kod",
+  "back end": "tył",
+  "card edge": "krawędź karty",
+  "new module": "nowy moduł",
+  "not routed": "bez trasy",
+  "no meter": "brak miernika",
+  "messages": "komunikaty",
+  "not listed": "nie ma na liście"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIA #",

@@ -1445,7 +1445,16 @@
   "OUTPUTS": "SORTIDAS",
   "PROCESSORS": "PROCESSURS",
   "SCIENCE": "SCIENZA",
-  "kit": "kit"
+  "kit": "kit",
+  "archive": "archiv",
+  "code": "code",
+  "back end": "part davos",
+  "card edge": "ur da la carta",
+  "new module": "nov modul",
+  "not routed": "betg dirigì",
+  "no meter": "nagin mesirader",
+  "messages": "messadis",
+  "not listed": "betg en la glista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz a LINGIA #",

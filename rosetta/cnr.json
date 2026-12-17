@@ -1445,7 +1445,16 @@
   "OUTPUTS": "IZLAZI",
   "PROCESSORS": "PROCESORI",
   "SCIENCE": "NAUKA",
-  "kit": "komplet"
+  "kit": "komplet",
+  "archive": "arhiva",
+  "code": "kod",
+  "back end": "zadnja strana",
+  "card edge": "ivica kartice",
+  "new module": "novi modul",
+  "not routed": "nije usmjereno",
+  "no meter": "nema mjerača",
+  "messages": "poruke",
+  "not listed": "nije na spisku"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

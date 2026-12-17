@@ -1445,7 +1445,16 @@
   "OUTPUTS": "IZHODI",
   "PROCESSORS": "OBDELAVA",
   "SCIENCE": "ZNANOST",
-  "kit": "komplet"
+  "kit": "komplet",
+  "archive": "arhiv",
+  "code": "koda",
+  "back end": "zadnja stran",
+  "card edge": "rob kartice",
+  "new module": "nov modul",
+  "not routed": "ni usmerjeno",
+  "no meter": "ni merilnika",
+  "messages": "sporočila",
+  "not listed": "ni na seznamu"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

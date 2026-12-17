@@ -1445,7 +1445,16 @@
   "OUTPUTS": "مخارج",
   "PROCESSORS": "معالجات",
   "SCIENCE": "علوم",
-  "kit": "مجموعة"
+  "kit": "مجموعة",
+  "archive": "أرشيف",
+  "code": "الشفرة",
+  "back end": "الواجهة الخلفية",
+  "card edge": "حافة البطاقة",
+  "new module": "وحدة جديدة",
+  "not routed": "غير موجَّه",
+  "no meter": "لا يوجد مقياس",
+  "messages": "رسائل",
+  "not listed": "غير مدرج"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz إلى خط #",

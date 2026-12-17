@@ -1445,7 +1445,16 @@
   "OUTPUTS": "DALJE",
   "PROCESSORS": "PËRPUNUES",
   "SCIENCE": "SHKENCË",
-  "kit": "kit"
+  "kit": "kit",
+  "archive": "arkiv",
+  "code": "kod",
+  "back end": "ana e pasme",
+  "card edge": "skaji i kartës",
+  "new module": "modul i ri",
+  "not routed": "pa rrugëzim",
+  "no meter": "pa matës",
+  "messages": "mesazhe",
+  "not listed": "jo në listë"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz te LINJË #",

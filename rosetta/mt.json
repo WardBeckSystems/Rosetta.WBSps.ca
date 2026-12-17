@@ -1445,7 +1445,16 @@
   "OUTPUTS": "ĦRUĠ",
   "PROCESSORS": "PROĊESSURI",
   "SCIENCE": "XJENZA",
-  "kit": "kit"
+  "kit": "kit",
+  "archive": "arkivju",
+  "code": "kodiċi",
+  "back end": "wara",
+  "card edge": "tarf tal-kard",
+  "new module": "modulu ġdid",
+  "not routed": "mhux indirizzat",
+  "no meter": "l-ebda miter",
+  "messages": "messaġġi",
+  "not listed": "mhux fil-lista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz lejn LINJA #",

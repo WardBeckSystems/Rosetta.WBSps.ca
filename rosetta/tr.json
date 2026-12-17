@@ -1445,7 +1445,16 @@
   "OUTPUTS": "ÇIKIŞLAR",
   "PROCESSORS": "İŞLEMCİLER",
   "SCIENCE": "BİLİM",
-  "kit": "kit"
+  "kit": "kit",
+  "archive": "arşiv",
+  "code": "kod",
+  "back end": "arka taraf",
+  "card edge": "kart kenarı",
+  "new module": "yeni modül",
+  "not routed": "yönlendirilmedi",
+  "no meter": "ölçer yok",
+  "messages": "mesajlar",
+  "not listed": "listede yok"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → HAT #",

@@ -1445,7 +1445,16 @@
   "OUTPUTS": "ИЗХОДИ",
   "PROCESSORS": "ОБРАБОТКА",
   "SCIENCE": "НАУКА",
-  "kit": "комплект"
+  "kit": "комплект",
+  "archive": "архив",
+  "code": "код",
+  "back end": "задна част",
+  "card edge": "ръб на платката",
+  "new module": "нов модул",
+  "not routed": "без маршрут",
+  "no meter": "няма измервател",
+  "messages": "съобщения",
+  "not listed": "не е в списъка"
  },
  "sentences": {
   "# Hz to LINE #": "Маршрут: # Hz → ЛИНИЯ #",

@@ -1445,7 +1445,16 @@
   "OUTPUTS": "VÄLJUNDID",
   "PROCESSORS": "TÖÖTLUS",
   "SCIENCE": "TEADUS",
-  "kit": "komplekt"
+  "kit": "komplekt",
+  "archive": "arhiiv",
+  "code": "kood",
+  "back end": "tagakülg",
+  "card edge": "kaardi serv",
+  "new module": "uus moodul",
+  "not routed": "marsruutimata",
+  "no meter": "mõõdikut pole",
+  "messages": "sõnumid",
+  "not listed": "pole loendis"
  },
  "sentences": {
   "# Hz to LINE #": "Suuna # Hz → LIIN #",

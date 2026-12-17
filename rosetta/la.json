@@ -1445,7 +1445,16 @@
   "INPUTS": "INTROITUS",
   "OUTPUTS": "EXITUS",
   "SCIENCE": "SCIENTIA",
-  "kit": "apparatus"
+  "kit": "apparatus",
+  "archive": "archivum",
+  "code": "codex",
+  "back end": "pars posterior",
+  "card edge": "ora chartae",
+  "new module": "modulus novus",
+  "not routed": "sine via",
+  "no meter": "sine metro",
+  "messages": "nuntii",
+  "not listed": "non in indice"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz ad LINEAM #",

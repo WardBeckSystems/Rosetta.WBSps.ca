@@ -1445,7 +1445,16 @@
   "OUTPUTS": "ԵԼՔԵՐ",
   "PROCESSORS": "ՄՇԱԿԻՉՆԵՐ",
   "SCIENCE": "ԳԻՏՈՒԹՅՈՒՆ",
-  "kit": "հավաքածու"
+  "kit": "հավաքածու",
+  "archive": "արխիվ",
+  "code": "կոդ",
+  "back end": "հետևի կողմ",
+  "card edge": "քարտի եզր",
+  "new module": "նոր մոդուլ",
+  "not routed": "չուղղորդված",
+  "no meter": "չափիչ չկա",
+  "messages": "հաղորդագրություններ",
+  "not listed": "ցանկում չկա"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz դեպի ԳԻԾ #",

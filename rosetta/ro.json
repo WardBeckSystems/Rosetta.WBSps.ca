@@ -1445,7 +1445,16 @@
   "OUTPUTS": "IEȘIRI",
   "PROCESSORS": "PROCESOARE",
   "SCIENCE": "ȘTIINȚĂ",
-  "kit": "kit"
+  "kit": "kit",
+  "archive": "arhivă",
+  "code": "cod",
+  "back end": "partea din spate",
+  "card edge": "marginea plăcii",
+  "new module": "modul nou",
+  "not routed": "nerutat",
+  "no meter": "fără instrument de măsură",
+  "messages": "mesaje",
+  "not listed": "nu este în listă"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz către LINIE #",

@@ -1445,7 +1445,16 @@
   "OUTPUTS": "IŠĖJIMAI",
   "PROCESSORS": "APDOROJIMAS",
   "SCIENCE": "MOKSLAS",
-  "kit": "rinkinys"
+  "kit": "rinkinys",
+  "archive": "archyvas",
+  "code": "kodas",
+  "back end": "galinė pusė",
+  "card edge": "plokštės kraštas",
+  "new module": "naujas modulis",
+  "not routed": "nenukreipta",
+  "no meter": "nėra matuoklio",
+  "messages": "pranešimai",
+  "not listed": "nėra sąraše"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINIJA #",

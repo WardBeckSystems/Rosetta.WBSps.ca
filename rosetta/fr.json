@@ -1445,7 +1445,16 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "SORTIES",
   "SCIENCE": "SCIENCE",
-  "kit": "kit"
+  "kit": "kit",
+  "archive": "archives",
+  "code": "code",
+  "back end": "arrière",
+  "card edge": "bord de carte",
+  "new module": "nouveau module",
+  "not routed": "non routé",
+  "no meter": "pas de mesure",
+  "messages": "messages",
+  "not listed": "non répertorié"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz vers LIGNE #",

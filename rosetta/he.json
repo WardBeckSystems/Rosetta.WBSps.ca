@@ -1445,7 +1445,16 @@
   "OUTPUTS": "יציאות",
   "PROCESSORS": "מעבדים",
   "SCIENCE": "מדע",
-  "kit": "ערכה"
+  "kit": "ערכה",
+  "archive": "ארכיון",
+  "code": "קוד",
+  "back end": "צד אחורי",
+  "card edge": "קצה הכרטיס",
+  "new module": "מודול חדש",
+  "not routed": "לא מנותב",
+  "no meter": "אין מד",
+  "messages": "הודעות",
+  "not listed": "לא ברשימה"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz אל קו #",

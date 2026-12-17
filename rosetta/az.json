@@ -1445,7 +1445,16 @@
   "INTERCOM": "İNTERKOM",
   "OUTPUTS": "ÇIXIŞLAR",
   "SCIENCE": "ELM",
-  "kit": "dəst"
+  "kit": "dəst",
+  "archive": "arxiv",
+  "code": "kod",
+  "back end": "arxa tərəf",
+  "card edge": "kart kənarı",
+  "new module": "yeni modul",
+  "not routed": "yönləndirilməyib",
+  "no meter": "ölçü cihazı yoxdur",
+  "messages": "mesajlar",
+  "not listed": "siyahıda yoxdur"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → XƏTT #",

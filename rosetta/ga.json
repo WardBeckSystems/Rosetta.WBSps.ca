@@ -1445,7 +1445,16 @@
   "INTERCOM": "IDIRCHUM",
   "OUTPUTS": "ASCHUIR",
   "SCIENCE": "EOLAÍOCHT",
-  "kit": "trealamh"
+  "kit": "trealamh",
+  "archive": "cartlann",
+  "code": "cód",
+  "back end": "cúl",
+  "card edge": "ciumhais an chárta",
+  "new module": "modúl nua",
+  "not routed": "gan ródú",
+  "no meter": "gan mhéadar",
+  "messages": "teachtaireachtaí",
+  "not listed": "gan liostú"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz chuig LÍNE #",

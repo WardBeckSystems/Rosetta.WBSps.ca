@@ -1445,7 +1445,16 @@
   "OUTPUTS": "VÝSTUPY",
   "PROCESSORS": "ZPRACOVÁNÍ",
   "SCIENCE": "VĚDA",
-  "kit": "sada"
+  "kit": "sada",
+  "archive": "archiv",
+  "code": "kód",
+  "back end": "zadní strana",
+  "card edge": "hrana karty",
+  "new module": "nový modul",
+  "not routed": "nesměrováno",
+  "no meter": "bez měřiče",
+  "messages": "zprávy",
+  "not listed": "není v seznamu"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LINKA #",

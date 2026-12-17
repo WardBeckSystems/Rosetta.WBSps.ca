@@ -1445,7 +1445,16 @@
   "INTERCOM": "INTERCOM",
   "OUTPUTS": "KIMENETEK",
   "SCIENCE": "TUDOMÁNY",
-  "kit": "készlet"
+  "kit": "készlet",
+  "archive": "archívum",
+  "code": "kód",
+  "back end": "hátoldal",
+  "card edge": "kártyaél",
+  "new module": "új modul",
+  "not routed": "nincs útvonal",
+  "no meter": "nincs mérő",
+  "messages": "üzenetek",
+  "not listed": "nincs a listán"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → VONAL #",

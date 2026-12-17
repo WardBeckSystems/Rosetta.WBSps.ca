@@ -1445,7 +1445,16 @@
   "OUTPUTS": "UTGANGER",
   "PROCESSORS": "BEHANDLING",
   "SCIENCE": "VITENSKAP",
-  "kit": "sett"
+  "kit": "sett",
+  "archive": "arkiv",
+  "code": "kode",
+  "back end": "bakside",
+  "card edge": "kortkant",
+  "new module": "ny modul",
+  "not routed": "ikke rutet",
+  "no meter": "ingen måler",
+  "messages": "meldinger",
+  "not listed": "ikke på listen"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz til LINJE #",

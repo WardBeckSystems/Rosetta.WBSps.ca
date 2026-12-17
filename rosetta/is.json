@@ -1445,7 +1445,16 @@
   "OUTPUTS": "ÚTTÖK",
   "PROCESSORS": "VINNSLA",
   "SCIENCE": "VÍSINDI",
-  "kit": "pakki"
+  "kit": "pakki",
+  "archive": "safn",
+  "code": "kóði",
+  "back end": "bakhlið",
+  "card edge": "kortabrún",
+  "new module": "ný eining",
+  "not routed": "ekki beint",
+  "no meter": "enginn mælir",
+  "messages": "skilaboð",
+  "not listed": "ekki á lista"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz í LÍNA #",
