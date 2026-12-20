@@ -1,10 +1,10 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * The languages of the Rosetta Stone and the countries where each is spoken (user, 2026-12-06: the EBU list, "I would
- * like each of these to be a part of the URL"). Each language-country pair is an address: xtm.wbsps.ca/fr-CA,
+ * The languages of the Rosetta Stone and the countries where each is spoken (user, 2026-12-06: the EBU (European Broadcasting Union) list, "I would
+ * like each of these to be a part of the URL"). Each language-country pair is an address (a URL (Uniform Resource Locator)): xtm.wbsps.ca/fr-CA,
  * /de-CH, /ar-EG … (public/.htaccess serves the app there; web/rosetta.ts reads and writes it).
  *
- * A second push of the MXL logo steps through CYCLE (below), the EBU five. The other languages open by their address.
+ * A second push of the MXL (Media eXchange Layer) logo steps through CYCLE (below), the EBU five. The other languages open by their address.
  * The next language is in the same country when it is spoken there (en-CA → fr-CA, fr-CH → de-CH, it-CH → … →
  * rm-CH), else in its home country.
  *
@@ -72,20 +72,20 @@ export const LANGUAGES: Language[] = [
 ];
 
 /** The codes of the languages. */
-export const LANG_CODES = LANGUAGES.map((l) => l.code);
+export const LANGUAGE_CODES = LANGUAGES.map((language) => language.code);
 /** A locale: a language in a country (fr-CA). */
 export interface Locale { lang: string; country: string }
 /** Gives the tag of a locale: "fr-CA". */
-export const tagOf = (l: Locale) => `${l.lang}-${l.country}`;
+export const tagOf = (locale: Locale) => `${locale.lang}-${locale.country}`;
 
-/** Reads "fr-ca", "FR-CA" or "fr" (the old setting) as a locale. Gives null when it is not one of ours. A country where the language is not spoken becomes its home country. */
-export function parseLocale(s: string | null | undefined): Locale | null {
-  const m = /^([a-z]{2,3})(?:[-_]([a-z]{2}))?$/i.exec(s ?? '');
-  if (!m) return null;
-  const L = LANGUAGES.find((x) => x.code === m[1]!.toLowerCase());
-  if (!L) return null;
-  const c = (m[2] ?? '').toUpperCase();
-  return { lang: L.code, country: L.countries.includes(c) ? c : L.countries[0]! };
+/** Reads `fr-ca`, `FR-CA` or `fr` (the old setting) as a locale. Gives null when it is not one of ours. A country where the language is not spoken becomes its home country. */
+export function parseLocale(text: string | null | undefined): Locale | null {
+  const match = /^([a-z]{2,3})(?:[-_]([a-z]{2}))?$/i.exec(text ?? '');
+  if (!match) return null;
+  const language = LANGUAGES.find((candidate) => candidate.code === match[1]!.toLowerCase());
+  if (!language) return null;
+  const country = (match[2] ?? '').toUpperCase();
+  return { lang: language.code, country: language.countries.includes(country) ? country : language.countries[0]! };
 }
 
 /**
@@ -94,28 +94,28 @@ export function parseLocale(s: string | null | undefined): Locale | null {
  */
 export const CYCLE = ['en', 'fr', 'de', 'nl', 'uk'];
 /** Gives the next language after this one in CYCLE, in the same country when it is spoken there. Why: a push of the MXL logo. */
-export function nextLocale(cur: Locale): Locale {
-  const i = CYCLE.indexOf(cur.lang);
-  const L = LANGUAGES.find((x) => x.code === CYCLE[(i + 1) % CYCLE.length])!;
-  return { lang: L.code, country: L.countries.includes(cur.country) ? cur.country : L.countries[0]! };
+export function nextLocale(current: Locale): Locale {
+  const cycleIndex = CYCLE.indexOf(current.lang);
+  const language = LANGUAGES.find((candidate) => candidate.code === CYCLE[(cycleIndex + 1) % CYCLE.length])!;
+  return { lang: language.code, country: language.countries.includes(current.country) ? current.country : language.countries[0]! };
 }
 
 /** Finds a locale at the end of the path of the page (/fr-CA, /XTM/fr-CA/). */
 export const LOCALE_PATH = /\/([a-z]{2,3}-[a-z]{2})\/?$/i;
 /** Gives the locale in the address of the page, or null. Why: an address with a locale opens in that language. */
 export function pathLocale(): Locale | null {
-  const m = LOCALE_PATH.exec(location.pathname);
-  return m ? parseLocale(m[1]) : null;
+  const match = LOCALE_PATH.exec(location.pathname);
+  return match ? parseLocale(match[1]) : null;
 }
 /**
  * Gives the folder of the app when the page is the console (root, index.html or a locale). Gives null on a page of its
  * own (/M494.3, /tcr). Why: the address of such a page must not change.
  */
 export function appFolder(): string | null {
-  const p = location.pathname;
-  const m = LOCALE_PATH.exec(p);
-  if (m) return p.slice(0, m.index + 1);
-  if (p.endsWith('/')) return p;
-  if (p.endsWith('/index.html')) return p.slice(0, -'index.html'.length);
+  const path = location.pathname;
+  const match = LOCALE_PATH.exec(path);
+  if (match) return path.slice(0, match.index + 1);
+  if (path.endsWith('/')) return path;
+  if (path.endsWith('/index.html')) return path.slice(0, -'index.html'.length);
   return null;
 }

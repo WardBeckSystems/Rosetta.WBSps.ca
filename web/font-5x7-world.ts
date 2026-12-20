@@ -1,7 +1,7 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
  * 5x7 dot-matrix glyphs for the scripts of the world, in addition to FONT_5X7 (src/views/xtm/lib/font-5x7.ts of the
- * XTM): 7 rows, 5 bits for each row (MSB = left column), strokes one dot wide. Only capitals where a script has case
+ * XTM (Ward-Beck XTM console)): 7 rows, 5 bits for each row (MSB (most significant bit) = left column), strokes one dot wide. Only capitals where a script has case
  * (the screens show upper case). Accented letters are not here: they fold to their base letter. No key here is also a
  * FONT_5X7 key.
  *
