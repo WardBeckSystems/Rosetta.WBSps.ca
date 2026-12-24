@@ -27,7 +27,7 @@
  * The file is not split: the translation, the page walker, the canvas patch and the language change share the same
  * module state (the language shown, the word maps, the caches).
  *
- * Used by: src/app.ts (initRosetta), src/views/xtm/lib/dot-matrix.ts and dot-name.ts (rosettaDots),
+ * Used by: src/app.ts (initialiseRosetta), src/views/xtm/lib/dot-matrix.ts and dot-name.ts (rosettaDots),
  * src/modules/foot-title.ts (englishText), src/views/pipeline-graph.ts, src/app/testimonials.ts.
  */
 import { LANGUAGES, appFolder, nextLocale, parseLocale, pathLocale, tagOf, type Locale } from './locales';
@@ -371,7 +371,7 @@ export function resetLanguage(): void { choose({ lang: 'en', country: ENGLISH.co
 export function setLocale(tag: string): void { const locale = parseLocale(tag); if (locale) choose(locale); }
 
 /** Starts the Rosetta Stone: the window functions for index.html, the theme watcher, and the first show. Why: src/app.ts calls it one time. */
-export function initRosetta(): void {
+export function initialiseRosetta(): void {
   (window as any).cycleLanguage = cycleLanguage;
   (window as any).resetLanguage = resetLanguage;
   (window as any).setLocale = setLocale;
