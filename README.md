@@ -1,21 +1,60 @@
 # Rosetta.WBSps.ca: the Rosetta Stone
 
-The Rosetta Stone of the Ward-Beck XTM: each word of the console next to its translations, and the engine that shows
+The Rosetta Stone of the Ward-Beck XTM (Ward-Beck XTM console): each word of the console next to its translations, and the engine that shows
 the whole page in another language.
 
-- In the MXL theme, each push of the MXL logo steps English → French → German → Dutch → Ukrainian (the EBU five) and
-  back.
-- 43 languages, each in each country where it is spoken, are an address of the console (`/fr-CA`, `/de-CH`,
-  `/ar-EG` …).
+- In the MXL (Media eXchange Layer) theme, a second push of the MXL logo changes the language. The order is English,
+  French, German, Dutch, Ukrainian (the EBU (European Broadcasting Union) five), then English again.
+- There are 43 languages. Each pair of a language and a country where people speak it is an address of the console
+  (`/fr-CA`, `/de-CH`, `/ar-EG` …).
+- The page shows another language only in the MXL theme. The other themes are always English.
 - The user asked for it (user, 2026-12-06: "MXL every time you press the MXL logo all the text should change
   languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like each of these to be a part of the URL").
+
+## How to use
+
+1. Open the XTM at an address with a language, for example https://xtm.wbsps.ca/fr-CA.
+2. Or open the MXL theme and push the MXL logo again to step through the EBU five.
+3. To see all words and all addresses, open the Rosetta guide in the GUIDES side bar.
+
+The browser keeps the language that you choose.
+
+## Engine interface
+
+This repository has no Tap plugin and no HTTP (HyperText Transfer Protocol) API (Application Programming Interface).
+It has no MIDI (Musical Instrument Digital Interface) 2.0 profile. The XTM calls these functions of `web/rosetta.ts`:
+
+| Function | What it does |
+|---|---|
+| `initialiseRosetta()` | Starts the engine. `src/app.ts` calls it one time. |
+| `setLocale(tag)` | Chooses a language and country, for example `fr-CA`. |
+| `cycleLanguage()` | Goes to the next language of the EBU five. |
+| `resetLanguage()` | Goes back to English. |
+| `rosetta(text)` | Gives the text in the language shown. |
+| `rosettaDots(text)` | Gives the text for a dot-matrix screen. |
+| `englishText(element)` | Gives the English text of an element. |
+| `onLanguage(listener)` | Calls `listener` after each change of language. |
+
+## Build, test and deploy
+
+The XTM builds this repository. There is no separate build and no separate install.
+
+```sh
+git clone --recurse-submodules https://github.com/WardBeckSystems/XTM.WBSps.ca && cd XTM.WBSps.ca
+npm install
+node Rosetta.WBSps.ca/tools/check-rosetta.mjs   # each language against the word list
+npm run dev                                     # a local page
+npm run build                                   # the site in dist/
+```
+
+A deploy of the XTM deploys the languages with it.
 
 ## Files
 
 | File | Job |
 |---|---|
 | `rosetta.json` | The English: each word and phrase of the console (`words`). A word in lower case matches any case; a word with capitals matches only as written (IN, OUT on keys). `"exact": true` makes a lower-case word match only as written. `"name": true` marks a name (Ward-Beck, Linux, Dante): as written in the Latin-letter languages, in Cyrillic in Ukrainian. |
-| `rosetta/<code>.json` | Each language in its own file (`uk.json` Ukrainian, `fr.json` French …): its words by their English, loaded only when shown. French, German, Dutch and Ukrainian (the EBU five with English) also have the tooltips as whole sentences (`sentences`, each number a `#`). |
+| `rosetta/<code>.json` | Each language in its own file (`uk.json` Ukrainian, `fr.json` French …): its words by their English, loaded only when shown. Each language also has the tooltips as whole sentences (`sentences`, each number a `#`). |
 | `rosetta/languages.json` | Each language, its countries and its addresses (written by `tools/check-rosetta.mjs`) |
 | `rosetta.html` | The Rosetta guide (the GUIDES side bar of the XTM): a table of each word in each language, with search; the column of the language shown is marked |
 | `web/rosetta.ts` | The engine: text nodes, tooltips, canvas text and dot-matrix screens in the language shown. It keeps the English of each node, so English comes back exactly. The longest phrase first, the case of the original kept. Names joined by `. - _ / @`, code, URLs, JSON and HTTP methods stay as typed. |
