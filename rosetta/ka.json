@@ -1483,7 +1483,8 @@
   "not routed": "არ არის მარშრუტიზებული",
   "no meter": "მზომი არ არის",
   "messages": "შეტყობინებები",
-  "not listed": "სიაში არ არის"
+  "not listed": "სიაში არ არის",
+  "schematic": "სქემა"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ხაზი #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · # დღეა წერს · ჩაწერა შეჩერდა",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · # დღეა წერს · ჩაწერა შეჩერდა",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · # დღეა წერს · ჩაწერა შეჩერდა",
-  "Skip to the view keys": "ხედების ღილაკებზე გადასვლა"
+  "Skip to the view keys": "ხედების ღილაკებზე გადასვლა",
+  "API REFERENCE": "API ცნობარი",
+  "export: all # entries": "ექსპორტი: ყველა # ჩანაწერი",
+  "export: the # entries shown": "ექსპორტი: ნაჩვენები # ჩანაწერი",
+  "Back to the schematic": "სქემაზე დაბრუნება",
+  "Download the entries shown as a CSV file": "ნაჩვენები ჩანაწერების ჩამოტვირთვა CSV ფაილად",
+  "Download the entries shown as a JSON file": "ნაჩვენები ჩანაწერების ჩამოტვირთვა JSON ფაილად",
+  "Open the API reference: every control, storage key and Tap address": "API ცნობარის გახსნა: ყველა მართვის ელემენტი, საცავის გასაღები და Tap მისამართი"
  }
 }

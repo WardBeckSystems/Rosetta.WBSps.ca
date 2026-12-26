@@ -1483,7 +1483,8 @@
   "not routed": "pa rrugëzim",
   "no meter": "pa matës",
   "messages": "mesazhe",
-  "not listed": "jo në listë"
+  "not listed": "jo në listë",
+  "schematic": "skema"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz te LINJË #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · shkruan prej #d · shkrimi u ndal",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · shkruan prej #d · shkrimi u ndal",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · shkruan prej #d · shkrimi u ndal",
-  "Skip to the view keys": "Kalo te tastet e pamjeve"
+  "Skip to the view keys": "Kalo te tastet e pamjeve",
+  "API REFERENCE": "REFERENCA E API-SË",
+  "export: all # entries": "eksporto: të gjitha # zërat",
+  "export: the # entries shown": "eksporto: # zërat e shfaqur",
+  "Back to the schematic": "Kthehu te skema",
+  "Download the entries shown as a CSV file": "Shkarko zërat e shfaqur si skedar CSV",
+  "Download the entries shown as a JSON file": "Shkarko zërat e shfaqur si skedar JSON",
+  "Open the API reference: every control, storage key and Tap address": "Hap referencën e API-së: çdo komandë, çelës ruajtjeje dhe adresë Tap"
  }
 }

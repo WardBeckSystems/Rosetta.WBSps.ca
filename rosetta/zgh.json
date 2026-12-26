@@ -1474,7 +1474,8 @@
   "SAP": "SAP",
   "MDS": "MDS",
   "DID NOT LOAD": "ⵓⵔ ⵉⵙⴰⵍⵉ",
-  "TRY AGAIN": "ⴰⵔⵎ ⴷⴰⵖ"
+  "TRY AGAIN": "ⴰⵔⵎ ⴷⴰⵖ",
+  "schematic": "ⴰⵣⵏⵣⵖ"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → ⴰⵣⵔⵉⴳ #",
@@ -2304,6 +2305,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · ⵉⵜⵜⴰⵔⴰ ⵙⴳ #d · ⵉⵃⴱⵙ ⵓⵔⴰ",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · ⵉⵜⵜⴰⵔⴰ ⵙⴳ #d · ⵉⵃⴱⵙ ⵓⵔⴰ",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · ⵉⵜⵜⴰⵔⴰ ⵙⴳ #d · ⵉⵃⴱⵙ ⵓⵔⴰ",
-  "Skip to the view keys": "ⴷⴷⵓ ⵖⵔ ⵜⵙⵓⵔⴰ ⵏ ⵜⵎⵥⵕⴰ"
+  "Skip to the view keys": "ⴷⴷⵓ ⵖⵔ ⵜⵙⵓⵔⴰ ⵏ ⵜⵎⵥⵕⴰ",
+  "API REFERENCE": "ⴰⵎⵙⵙⵓⵜⵔ API",
+  "export: all # entries": "ⴰⵙⵙⵓⴼⵖ: ⴰⴽⴽⵯ # ⵉⵏⵙⵙⵉⵅⴼⵏ",
+  "export: the # entries shown": "ⴰⵙⵙⵓⴼⵖ: # ⵉⵏⵙⵙⵉⵅⴼⵏ ⵉⵜⵜⵓⵙⴽⴰⵏⵏ",
+  "Back to the schematic": "ⵓⵖⵓⵍ ⵙ ⵓⵣⵏⵣⵖ",
+  "Download the entries shown as a CSV file": "ⴰⴳⵎ ⵉⵏⵙⵙⵉⵅⴼⵏ ⵉⵜⵜⵓⵙⴽⴰⵏⵏ ⴷ ⴰⴼⴰⵢⵍⵓ CSV",
+  "Download the entries shown as a JSON file": "ⴰⴳⵎ ⵉⵏⵙⵙⵉⵅⴼⵏ ⵉⵜⵜⵓⵙⴽⴰⵏⵏ ⴷ ⴰⴼⴰⵢⵍⵓ JSON",
+  "Open the API reference: every control, storage key and Tap address": "ⵕⵥⵎ ⴰⵎⵙⵙⵓⵜⵔ API: ⴽⵓ ⴰⵙⵏⵇⴷ, ⵜⴰⵙⴰⵔⵓⵜ ⵏ ⵓⵙⵎⵎⴻⵜⵔ ⴷ ⵜⴰⵏⵙⴰ ⵏ Tap"
  }
 }

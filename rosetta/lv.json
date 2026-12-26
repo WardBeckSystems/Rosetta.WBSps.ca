@@ -1483,7 +1483,8 @@
   "not routed": "nav maršrutēts",
   "no meter": "nav mērītāja",
   "messages": "ziņojumi",
-  "not listed": "nav sarakstā"
+  "not listed": "nav sarakstā",
+  "schematic": "shēma"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz → LĪNIJA #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · raksta jau #d · rakstīšana apstājusies",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · raksta jau #d · rakstīšana apstājusies",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · raksta jau #d · rakstīšana apstājusies",
-  "Skip to the view keys": "Pāriet uz skatu taustiņiem"
+  "Skip to the view keys": "Pāriet uz skatu taustiņiem",
+  "API REFERENCE": "API UZZIŅAS",
+  "export: all # entries": "eksports: visi # ieraksti",
+  "export: the # entries shown": "eksports: parādītie # ieraksti",
+  "Back to the schematic": "Atpakaļ uz shēmu",
+  "Download the entries shown as a CSV file": "Lejupielādēt parādītos ierakstus kā CSV failu",
+  "Download the entries shown as a JSON file": "Lejupielādēt parādītos ierakstus kā JSON failu",
+  "Open the API reference: every control, storage key and Tap address": "Atvērt API uzziņas: katra vadīkla, krātuves atslēga un Tap adrese"
  }
 }

@@ -1483,7 +1483,8 @@
   "not routed": "niet gerouteerd",
   "no meter": "geen meter",
   "messages": "berichten",
-  "not listed": "niet in de lijst"
+  "not listed": "niet in de lijst",
+  "schematic": "schema"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz naar LIJN #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · schrijft al #d · schrijven gestopt",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · schrijft al #d · schrijven gestopt",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · schrijft al #d · schrijven gestopt",
-  "Skip to the view keys": "Naar de weergavetoetsen"
+  "Skip to the view keys": "Naar de weergavetoetsen",
+  "API REFERENCE": "API-REFERENTIE",
+  "export: all # entries": "export: alle # items",
+  "export: the # entries shown": "export: de # getoonde items",
+  "Back to the schematic": "Terug naar het schema",
+  "Download the entries shown as a CSV file": "De getoonde items als CSV-bestand downloaden",
+  "Download the entries shown as a JSON file": "De getoonde items als JSON-bestand downloaden",
+  "Open the API reference: every control, storage key and Tap address": "De API-referentie openen: elke bediening, opslagsleutel en Tap-adres"
  }
 }

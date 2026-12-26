@@ -1483,7 +1483,8 @@
   "not routed": "betg dirigì",
   "no meter": "nagin mesirader",
   "messages": "messadis",
-  "not listed": "betg en la glista"
+  "not listed": "betg en la glista",
+  "schematic": "schema"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz a LINGIA #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · scriva dapi #d · scriver fermà",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · scriva dapi #d · scriver fermà",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · scriva dapi #d · scriver fermà",
-  "Skip to the view keys": "Siglir a las tastas da vistas"
+  "Skip to the view keys": "Siglir a las tastas da vistas",
+  "API REFERENCE": "REFERENZA API",
+  "export: all # entries": "export: tut las # endataziuns",
+  "export: the # entries shown": "export: las # endataziuns mussadas",
+  "Back to the schematic": "Enavos al schema",
+  "Download the entries shown as a CSV file": "Telechargiar las endataziuns mussadas sco datoteca CSV",
+  "Download the entries shown as a JSON file": "Telechargiar las endataziuns mussadas sco datoteca JSON",
+  "Open the API reference: every control, storage key and Tap address": "Avrir la referenza API: mintga element da cumond, clav d'arcun ed adressa dal Tap"
  }
 }

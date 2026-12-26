@@ -2391,6 +2391,9 @@
    "en": "scan"
   },
   {
+   "en": "schematic"
+  },
+  {
    "en": "science"
   },
   {
@@ -5321,6 +5324,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped",
-  "Skip to the view keys"
+  "Skip to the view keys",
+  "API REFERENCE",
+  "export: all # entries",
+  "export: the # entries shown",
+  "Back to the schematic",
+  "Download the entries shown as a CSV file",
+  "Download the entries shown as a JSON file",
+  "Open the API reference: every control, storage key and Tap address"
  ]
 }

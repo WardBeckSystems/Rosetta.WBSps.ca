@@ -1483,7 +1483,8 @@
   "not routed": "לא מנותב",
   "no meter": "אין מד",
   "messages": "הודעות",
-  "not listed": "לא ברשימה"
+  "not listed": "לא ברשימה",
+  "schematic": "תרשים"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz אל קו #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · כותב מזה #d · הכתיבה נעצרה",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · כותב מזה #d · הכתיבה נעצרה",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · כותב מזה #d · הכתיבה נעצרה",
-  "Skip to the view keys": "דילוג אל מקשי התצוגות"
+  "Skip to the view keys": "דילוג אל מקשי התצוגות",
+  "API REFERENCE": "מדריך API",
+  "export: all # entries": "ייצוא: כל # הרשומות",
+  "export: the # entries shown": "ייצוא: # הרשומות המוצגות",
+  "Back to the schematic": "חזרה לתרשים",
+  "Download the entries shown as a CSV file": "הורדת הרשומות המוצגות כקובץ CSV",
+  "Download the entries shown as a JSON file": "הורדת הרשומות המוצגות כקובץ JSON",
+  "Open the API reference: every control, storage key and Tap address": "פתיחת מדריך ה-API: כל פקד, מפתח אחסון וכתובת Tap"
  }
 }

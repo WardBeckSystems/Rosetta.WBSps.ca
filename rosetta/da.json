@@ -1483,7 +1483,8 @@
   "not routed": "ikke routet",
   "no meter": "ingen måler",
   "messages": "beskeder",
-  "not listed": "ikke på listen"
+  "not listed": "ikke på listen",
+  "schematic": "diagram"
  },
  "sentences": {
   "# Hz to LINE #": "# Hz til LINJE #",
@@ -2313,6 +2314,13 @@
   "wbs-rack-m#b-# · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-rack-m#b-# · domain-wbs-dmf-# · har skrevet i #d · skrivning stoppet",
   "wbs-sprockets · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets · domain-wbs-dmf-# · har skrevet i #d · skrivning stoppet",
   "wbs-sprockets-play · domain-wbs-dmf-# · writing #d · writer stopped": "wbs-sprockets-play · domain-wbs-dmf-# · har skrevet i #d · skrivning stoppet",
-  "Skip to the view keys": "Gå til visningstasterne"
+  "Skip to the view keys": "Gå til visningstasterne",
+  "API REFERENCE": "API-REFERENCE",
+  "export: all # entries": "eksport: alle # poster",
+  "export: the # entries shown": "eksport: de # viste poster",
+  "Back to the schematic": "Tilbage til diagrammet",
+  "Download the entries shown as a CSV file": "Download de viste poster som en CSV-fil",
+  "Download the entries shown as a JSON file": "Download de viste poster som en JSON-fil",
+  "Open the API reference: every control, storage key and Tap address": "Åbn API-referencen: hver kontrol, lagernøgle og Tap-adresse"
  }
 }
