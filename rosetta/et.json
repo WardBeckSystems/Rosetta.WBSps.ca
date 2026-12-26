@@ -2075,7 +2075,7 @@
   "Read the library folder again ()": "Loe klipikogu kaust uuesti ()",
   "Receivers (the Network and MoIP flows, router CH # / CH #)": "Vastuvõtjad (Võrgu ja MoIP vood, ruuteri CH # / CH #)",
   "Receivers: the flow each one listens to": "Vastuvõtjad: voog, mida igaüks kuulab",
-  "Ref Tones (the POD-#: four reference tones to align to loudness standards, and the phase meter)": "Võrdlustoonid (POD-#: neli võrdlustooni valjusstandarditega joondamiseks ja faasimõõtur)",
+  "Ref Tones (the POD-#: four reference tones to align to loudness standards)": "Võrdlustoonid (POD-#: neli võrdlustooni valjusstandarditega joondamiseks)",
   "Release notes and every download on GitHub": "Väljalaskemärkmed ja kõik allalaadimised GitHubis",
   "Remove Digital inputs #-# (#-#-A#)": "Eemalda digitaalsisendid #-# (#-#-A#)",
   "Remove Digital inputs #-# (#-#-A#) (#)": "Eemalda digitaalsisendid #-# (#-#-A#) (#)",

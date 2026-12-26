@@ -2075,7 +2075,7 @@
   "Read the library folder again ()": "A könyvtármappa újraolvasása ()",
   "Receivers (the Network and MoIP flows, router CH # / CH #)": "Vevők (a hálózati és a MoIP folyamok, router CH # / CH #)",
   "Receivers: the flow each one listens to": "Vevők: a folyam, amelyet mindegyik hallgat",
-  "Ref Tones (the POD-#: four reference tones to align to loudness standards, and the phase meter)": "Referenciahangok (a POD-#: négy referenciahang a hangosságszabványokhoz igazításhoz, és a fázismérő)",
+  "Ref Tones (the POD-#: four reference tones to align to loudness standards)": "Referenciahangok (a POD-#: négy referenciahang a hangosságszabványokhoz igazításhoz)",
   "Release notes and every download on GitHub": "Kiadási megjegyzések és minden letöltés a GitHubon",
   "Remove Digital inputs #-# (#-#-A#)": "#-# digitális bemenet eltávolítása (#-#-A#)",
   "Remove Digital inputs #-# (#-#-A#) (#)": "#-# digitális bemenet eltávolítása (#-#-A#) (#)",

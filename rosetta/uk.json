@@ -2075,7 +2075,7 @@
   "Read the library folder again ()": "Перечитати теку бібліотеки ()",
   "Receivers (the Network and MoIP flows, router CH # / CH #)": "Приймачі (потоки мережі й MoIP, маршрутизатор CH # / CH #)",
   "Receivers: the flow each one listens to": "Приймачі: потік, який слухає кожен",
-  "Ref Tones (the POD-#: four reference tones to align to loudness standards, and the phase meter)": "Опорні тони (POD-#: чотири опорні тони для вирівнювання за стандартами гучності та фазометр)",
+  "Ref Tones (the POD-#: four reference tones to align to loudness standards)": "Опорні тони (POD-#: чотири опорні тони для вирівнювання за стандартами гучності)",
   "Release notes and every download on GitHub": "Примітки до випуску й усі завантаження на GitHub",
   "Remove Digital inputs #-# (#-#-A#)": "Прибрати цифрові входи #-# (#-#-A#)",
   "Remove Digital inputs #-# (#-#-A#) (#)": "Прибрати цифрові входи #-# (#-#-A#) (#)",

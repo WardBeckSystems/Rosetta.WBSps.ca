@@ -2075,7 +2075,7 @@
   "Read the library folder again ()": "Lexo përsëri dosjen e bibliotekës ()",
   "Receivers (the Network and MoIP flows, router CH # / CH #)": "Marrësit (rrjedhat e rrjetit dhe MoIP, ruteri KAN # / KAN #)",
   "Receivers: the flow each one listens to": "Marrësit: rrjedha që dëgjon secili",
-  "Ref Tones (the POD-#: four reference tones to align to loudness standards, and the phase meter)": "Tonet e referencës (POD-#: katër tone reference për rreshtim sipas standardeve të fortësisë, dhe matësi i fazës)",
+  "Ref Tones (the POD-#: four reference tones to align to loudness standards)": "Tonet e referencës (POD-#: katër tone reference për rreshtim sipas standardeve të fortësisë)",
   "Release notes and every download on GitHub": "Shënimet e versionit dhe çdo shkarkim në GitHub",
   "Remove Digital inputs #-# (#-#-A#)": "Hiq hyrjet dixhitale #-# (#-#-A#)",
   "Remove Digital inputs #-# (#-#-A#) (#)": "Hiq hyrjet dixhitale #-# (#-#-A#) (#)",

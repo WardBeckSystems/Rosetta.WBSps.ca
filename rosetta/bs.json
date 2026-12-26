@@ -2075,7 +2075,7 @@
   "Read the library folder again ()": "Ponovo učitaj folder biblioteke ()",
   "Receivers (the Network and MoIP flows, router CH # / CH #)": "Prijemnici (mrežni i MoIP tokovi, CH # / CH # rutera)",
   "Receivers: the flow each one listens to": "Prijemnici: tok koji svaki od njih sluša",
-  "Ref Tones (the POD-#: four reference tones to align to loudness standards, and the phase meter)": "Referentni tonovi (POD-#: četiri referentna tona za poravnanje prema standardima glasnoće i fazni mjerač)",
+  "Ref Tones (the POD-#: four reference tones to align to loudness standards)": "Referentni tonovi (POD-#: četiri referentna tona za poravnanje prema standardima glasnoće)",
   "Release notes and every download on GitHub": "Napomene o izdanju i sva preuzimanja na GitHubu",
   "Remove Digital inputs #-# (#-#-A#)": "Ukloni digitalne ulaze #-# (#-#-A#)",
   "Remove Digital inputs #-# (#-#-A#) (#)": "Ukloni digitalne ulaze #-# (#-#-A#) (#)",
