@@ -1,0 +1,149 @@
+{
+ "format": 1,
+ "units": {
+  "api": {
+   "format": 1,
+   "unit": "api",
+   "status": "skipped",
+   "why": "--no-api",
+   "date": "2026-12-26T13:32:03Z",
+   "fingerprint": "b35b9501420dd24c3dadcf7286f52b6fe48f17c1c57051f230ab0471a049cd97",
+   "shellCommit": "ec40e7198b19f5bf802d6b33c4d6a165d9fa4ced",
+   "moduleCommit": "6cb76acf27f30782f9bdcd6141742df67df6aa06",
+   "tools": {
+    "node": "24.11",
+    "chrome": "159",
+    "vite": "8.3.8"
+   },
+   "dependencies": "042f4794af5a"
+  },
+  "checks": {
+   "format": 1,
+   "unit": "checks",
+   "status": "skipped",
+   "why": "none listed",
+   "date": "2026-12-26T13:32:03Z",
+   "fingerprint": "b35b9501420dd24c3dadcf7286f52b6fe48f17c1c57051f230ab0471a049cd97",
+   "shellCommit": "ec40e7198b19f5bf802d6b33c4d6a165d9fa4ced",
+   "moduleCommit": "6cb76acf27f30782f9bdcd6141742df67df6aa06",
+   "tools": {
+    "node": "24.11",
+    "chrome": "159",
+    "vite": "8.3.8"
+   },
+   "dependencies": "042f4794af5a"
+  },
+  "golden": {
+   "format": 1,
+   "unit": "golden",
+   "status": "pass",
+   "why": "1 view(s) as stored",
+   "date": "2026-12-26T13:32:03Z",
+   "fingerprint": "b35b9501420dd24c3dadcf7286f52b6fe48f17c1c57051f230ab0471a049cd97",
+   "shellCommit": "ec40e7198b19f5bf802d6b33c4d6a165d9fa4ced",
+   "moduleCommit": "6cb76acf27f30782f9bdcd6141742df67df6aa06",
+   "tools": {
+    "node": "24.11",
+    "chrome": "159",
+    "vite": "8.3.8"
+   },
+   "dependencies": "042f4794af5a"
+  },
+  "links": {
+   "format": 1,
+   "unit": "links",
+   "status": "pass",
+   "why": "4 pages, 7 links, external skipped",
+   "date": "2026-12-26T13:32:03Z",
+   "fingerprint": "b35b9501420dd24c3dadcf7286f52b6fe48f17c1c57051f230ab0471a049cd97",
+   "shellCommit": "ec40e7198b19f5bf802d6b33c4d6a165d9fa4ced",
+   "moduleCommit": "6cb76acf27f30782f9bdcd6141742df67df6aa06",
+   "tools": {
+    "node": "24.11",
+    "chrome": "159",
+    "vite": "8.3.8"
+   },
+   "dependencies": "042f4794af5a"
+  },
+  "rust": {
+   "format": 1,
+   "unit": "rust",
+   "status": "skipped",
+   "why": "--no-rust",
+   "date": "2026-12-26T13:32:03Z",
+   "fingerprint": "b35b9501420dd24c3dadcf7286f52b6fe48f17c1c57051f230ab0471a049cd97",
+   "shellCommit": "ec40e7198b19f5bf802d6b33c4d6a165d9fa4ced",
+   "moduleCommit": "6cb76acf27f30782f9bdcd6141742df67df6aa06",
+   "tools": {
+    "node": "24.11",
+    "chrome": "159",
+    "vite": "8.3.8"
+   },
+   "dependencies": "042f4794af5a"
+  }
+ },
+ "sets": {
+  "042f4794af5a": [
+   "Rosetta.WBSps.ca/.github/workflows/links.yml",
+   "Rosetta.WBSps.ca/LICENSE",
+   "Rosetta.WBSps.ca/NOTICE",
+   "Rosetta.WBSps.ca/README.md",
+   "Rosetta.WBSps.ca/TEST.md",
+   "Rosetta.WBSps.ca/TRANSLATING.md",
+   "Rosetta.WBSps.ca/module-interface.json",
+   "Rosetta.WBSps.ca/rosetta.html",
+   "Rosetta.WBSps.ca/rosetta.json",
+   "Rosetta.WBSps.ca/rosetta/ar.json",
+   "Rosetta.WBSps.ca/rosetta/az.json",
+   "Rosetta.WBSps.ca/rosetta/bg.json",
+   "Rosetta.WBSps.ca/rosetta/bs.json",
+   "Rosetta.WBSps.ca/rosetta/ca.json",
+   "Rosetta.WBSps.ca/rosetta/cnr.json",
+   "Rosetta.WBSps.ca/rosetta/cs.json",
+   "Rosetta.WBSps.ca/rosetta/da.json",
+   "Rosetta.WBSps.ca/rosetta/de.json",
+   "Rosetta.WBSps.ca/rosetta/el.json",
+   "Rosetta.WBSps.ca/rosetta/es.json",
+   "Rosetta.WBSps.ca/rosetta/et.json",
+   "Rosetta.WBSps.ca/rosetta/fi.json",
+   "Rosetta.WBSps.ca/rosetta/fr.json",
+   "Rosetta.WBSps.ca/rosetta/ga.json",
+   "Rosetta.WBSps.ca/rosetta/he.json",
+   "Rosetta.WBSps.ca/rosetta/hr.json",
+   "Rosetta.WBSps.ca/rosetta/hu.json",
+   "Rosetta.WBSps.ca/rosetta/hy.json",
+   "Rosetta.WBSps.ca/rosetta/is.json",
+   "Rosetta.WBSps.ca/rosetta/it.json",
+   "Rosetta.WBSps.ca/rosetta/ka.json",
+   "Rosetta.WBSps.ca/rosetta/la.json",
+   "Rosetta.WBSps.ca/rosetta/languages.json",
+   "Rosetta.WBSps.ca/rosetta/lb.json",
+   "Rosetta.WBSps.ca/rosetta/lt.json",
+   "Rosetta.WBSps.ca/rosetta/lv.json",
+   "Rosetta.WBSps.ca/rosetta/mk.json",
+   "Rosetta.WBSps.ca/rosetta/mt.json",
+   "Rosetta.WBSps.ca/rosetta/nb.json",
+   "Rosetta.WBSps.ca/rosetta/nl.json",
+   "Rosetta.WBSps.ca/rosetta/pl.json",
+   "Rosetta.WBSps.ca/rosetta/pt.json",
+   "Rosetta.WBSps.ca/rosetta/rm.json",
+   "Rosetta.WBSps.ca/rosetta/ro.json",
+   "Rosetta.WBSps.ca/rosetta/sk.json",
+   "Rosetta.WBSps.ca/rosetta/sl.json",
+   "Rosetta.WBSps.ca/rosetta/sq.json",
+   "Rosetta.WBSps.ca/rosetta/sr.json",
+   "Rosetta.WBSps.ca/rosetta/sv.json",
+   "Rosetta.WBSps.ca/rosetta/tr.json",
+   "Rosetta.WBSps.ca/rosetta/uk.json",
+   "Rosetta.WBSps.ca/rosetta/zgh.json",
+   "Rosetta.WBSps.ca/test/golden/loudness.json",
+   "Rosetta.WBSps.ca/test/module-test.json",
+   "Rosetta.WBSps.ca/test/run.mjs",
+   "Rosetta.WBSps.ca/tools/check-rosetta.mjs",
+   "Rosetta.WBSps.ca/tools/lint-rosetta.py",
+   "Rosetta.WBSps.ca/web/font-5x7-world.ts",
+   "Rosetta.WBSps.ca/web/locales.ts",
+   "Rosetta.WBSps.ca/web/rosetta.ts"
+  ]
+ }
+}
