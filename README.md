@@ -3,18 +3,19 @@
 The Rosetta Stone of the Ward-Beck XTM (Ward-Beck XTM console): each word of the console next to its translations, and the engine that shows
 the whole page in another language.
 
-- In the MXL (Media eXchange Layer) theme, a second push of the MXL logo changes the language. The order is English,
-  French, German, Dutch, Ukrainian (the EBU (European Broadcasting Union) five), then English again.
+- In the MXL (Media eXchange Layer) theme, the page shows in the language chosen in the XTM's Settings (MXL
+  Language). The MXL logo does not change the language (XTM#334).
 - There are 43 languages. Each pair of a language and a country where people speak it is an address of the console
   (`/fr-CA`, `/de-CH`, `/ar-EG` …).
 - The page shows another language only in the MXL theme. The other themes are always English.
 - The user asked for it (user, 2026-12-06: "MXL every time you press the MXL logo all the text should change
-  languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like each of these to be a part of the URL").
+  languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like each of these to be a part of the URL"). Since XTM#334 the logo does not turn the language: a
+  click on a badge must not change what an operator reads on air.
 
 ## How to use
 
 1. Open the XTM at an address with a language, for example https://xtm.wbsps.ca/fr-CA.
-2. Or open the MXL theme and push the MXL logo again to step through the EBU five.
+2. Or open the MXL theme and choose the language in Settings, MXL Language.
 3. To see all words and all addresses, open the Rosetta guide in the GUIDES side bar.
 
 The browser keeps the language that you choose.
@@ -28,8 +29,8 @@ It has no MIDI (Musical Instrument Digital Interface) 2.0 profile. The XTM calls
 |---|---|
 | `initialiseRosetta()` | Starts the engine. `src/app.ts` calls it one time. |
 | `setLocale(tag)` | Chooses a language and country, for example `fr-CA`. |
-| `cycleLanguage()` | Goes to the next language of the EBU five. |
-| `resetLanguage()` | Goes back to English. |
+| `cycleLanguage()` | Goes to the next language of the EBU (European Broadcasting Union) five. The XTM does not call it now. |
+| `resetLanguage()` | Goes back to English. The XTM does not call it now. |
 | `rosetta(text)` | Gives the text in the language shown. |
 | `rosettaDots(text)` | Gives the text for a dot-matrix screen. |
 | `englishText(element)` | Gives the English text of an element. |
@@ -58,7 +59,7 @@ A deploy of the XTM deploys the languages with it.
 | `rosetta/languages.json` | Each language, its countries and its addresses (written by `tools/check-rosetta.mjs`) |
 | `rosetta.html` | The Rosetta guide (the GUIDES side bar of the XTM): a table of each word in each language, with search; the column of the language shown is marked |
 | `web/rosetta.ts` | The engine: text nodes, tooltips, canvas text and dot-matrix screens in the language shown. It keeps the English of each node, so English comes back exactly. The longest phrase first, the case of the original kept. Names joined by `. - _ / @`, code, URLs, JSON and HTTP methods stay as typed. |
-| `web/locales.ts` | The languages, their countries, the address of each, and the cycle of the logo (`CYCLE`) |
+| `web/locales.ts` | The languages, their countries, the address of each, and the order of `cycleLanguage` (`CYCLE`) |
 | `web/font-5x7-world.ts` | The dot-matrix letters of the scripts of the world (Greek, Cyrillic, Armenian, Georgian, Hebrew, Arabic, Tifinagh …), in addition to the Latin `font-5x7.ts` of the XTM |
 | `TRANSLATING.md` | How to translate: the rules (key labels as the screen shows them, which names stay), the meanings of the terms of the console, the checks |
 | `tools/lint-rosetta.py` | Finds English left in, key labels not as on the screen, and words copied from English |
