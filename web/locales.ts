@@ -4,7 +4,8 @@
  * like each of these to be a part of the URL"). Each language-country pair is an address (a URL (Uniform Resource Locator)): xtm.wbsps.ca/fr-CA,
  * /de-CH, /ar-EG … (public/.htaccess serves the app there; web/rosetta.ts reads and writes it).
  *
- * A second push of the MXL (Media eXchange Layer) logo steps through CYCLE (below), the EBU five. The other languages open by their address.
+ * The MXL (Media eXchange Layer) language is chosen in the XTM (Ward-Beck XTM console) Settings, or by the address. CYCLE (below) is the order of
+ * cycleLanguage, the EBU five.
  * The next language is in the same country when it is spoken there (en-CA → fr-CA, fr-CH → de-CH, it-CH → … →
  * rm-CH), else in its home country.
  *
@@ -89,11 +90,11 @@ export function parseLocale(text: string | null | undefined): Locale | null {
 }
 
 /**
- * The languages that the MXL logo steps through (user, 2026-12-06: "EBU 5 only"): the languages whose tooltips have
- * whole sentences. The others open by their address (/es-ES …). From one of them, the logo goes back to English.
+ * The languages that cycleLanguage steps through (user, 2026-12-06: "EBU 5 only"): the languages whose tooltips have
+ * whole sentences. From any other language, the next one is English. The XTM does not call cycleLanguage now (XTM#334).
  */
 export const CYCLE = ['en', 'fr', 'de', 'nl', 'uk'];
-/** Gives the next language after this one in CYCLE, in the same country when it is spoken there. Why: a push of the MXL logo. */
+/** Gives the next language after this one in CYCLE, in the same country when it is spoken there. Why: cycleLanguage (rosetta.ts). */
 export function nextLocale(current: Locale): Locale {
   const cycleIndex = CYCLE.indexOf(current.lang);
   const language = LANGUAGES.find((candidate) => candidate.code === CYCLE[(cycleIndex + 1) % CYCLE.length])!;

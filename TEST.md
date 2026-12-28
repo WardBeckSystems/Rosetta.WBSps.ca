@@ -34,8 +34,8 @@ Open the XTM.
 
 1. Open the XTM at `/fr-CA`. Make sure that the footer, the keys, the tooltips and the dot-matrix screens are in
    French. Do this again with `/uk` (Cyrillic on the dot matrix) and `/ar-EG`.
-2. In the MXL theme, push the MXL logo. Make sure that the language steps English → French → German → Dutch →
-   Ukrainian and back, and that the English comes back exactly.
+2. In the MXL theme, choose French, German, Dutch, Ukrainian and English in Settings, MXL Language. Make sure that
+   the page shows each, that the English comes back exactly, and that a push of the MXL logo changes no language.
 3. Open the Rosetta guide (GUIDES side bar) and search for a word. Make sure that the column of the language shown is
    marked.
 4. After you add a word, run `node tools/check-rosetta.mjs` (it also writes `rosetta/languages.json`) and

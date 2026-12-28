@@ -7,9 +7,9 @@
  * languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like this EBU languages to cover a list of words
  * like a rosetta stone").
  *
- * In the MXL theme, a second push of the MXL logo changes the language: English → Français → Deutsch → Nederlands →
- * Українська → English (index.html switchOrCycleTab). A change into MXL from another theme starts in English (a push
- * of the logo is a full reset). The other themes are always English.
+ * In the MXL theme the page shows the language chosen in the XTM (Ward-Beck XTM console) Settings, MXL Language. The MXL logo does not change the
+ * language (XTM#334: a click on a badge must not change what an operator reads on air). A change into MXL from another
+ * theme keeps the language chosen. The other themes are always English.
  *
  * The engine works word by word, the longest phrase first, and keeps the case of the original (KEY LABELS stay
  * capitals). It changes all that the page shows: its text, titles and aria labels (a MutationObserver follows the
@@ -18,7 +18,7 @@
  *
  * Each language of the EBU list (web/locales.ts), in each country where it is spoken, is an address (user,
  * 2026-12-06: "I would like each of these to be a part of the URL"); each is a URL (Uniform Resource Locator). xtm.wbsps.ca/fr-CA opens MXL in French, and each
- * push of the logo writes the language shown into the address (English with no country of its own is the bare
+ * change of the language writes the language shown into the address (English with no country of its own is the bare
  * address). rosetta.json is the English. Each language is rosetta/<code>.json (its words by their English, and for
  * the EBU five the tooltips as whole sentences), loaded when it first shows. A word that the file of a language does
  * not have (a new word) stays in English. Arabic and Hebrew are written right to left inside their own text (the
@@ -363,9 +363,9 @@ function choose(locale: Locale): void {
   try { localStorage.setItem(KEY, locale.lang); localStorage.setItem(KEY_LOCALE, tagOf(locale)); } catch { /* private mode */ }
   void show();
 }
-/** A second push of the MXL logo: the next language. */
+/** Chooses the next language of the EBU five. The XTM does not call it now (XTM#334). */
 export function cycleLanguage(): void { choose(nextLocale(chosen)); }
-/** A change into MXL from another theme: English, as at the start. */
+/** Chooses English, as at the start. The XTM does not call it now (XTM#334). */
 export function resetLanguage(): void { choose({ lang: 'en', country: ENGLISH.country }); }
 /** Chooses a locale by its tag (fr-CA), as the address has it. */
 export function setLocale(tag: string): void { const locale = parseLocale(tag); if (locale) choose(locale); }
