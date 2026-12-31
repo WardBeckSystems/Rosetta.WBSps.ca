@@ -20,6 +20,7 @@ The command uses [test/module-test.json](test/module-test.json). It checks these
 | Check | What it checks |
 |---|---|
 | Links | Each link in the Markdown and HTML of this repo goes to a file that git tracks, and each `#anchor` goes to a heading. |
+| `test/locales.test.mjs` | How a tag or an address becomes a language in a country, and which language comes next. |
 | The XTM, headless, on ANALYZERS → LOUDNESS | 17 `.fv-group-btn .footer-view-name` items. No part is outside its module. No script error. |
 
 Exit 0: each check passed or was skipped. On a failure, the reason is below the summary table. The screenshot is in

@@ -1,4 +1,5 @@
 {
+  "checks": ["node --test SUB MODULE - Rosetta.WBSps.ca/test/locales.test.mjs"],
   "views": [
     {"view": "loudness", "page": {".fv-group-btn .footer-view-name": 17}}
   ]
