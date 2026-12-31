@@ -6,84 +6,86 @@
    "unit": "api",
    "status": "skipped",
    "why": "--no-api",
-   "date": "2026-12-28T10:01:02Z",
-   "fingerprint": "b257fbd4da843df138a5a7d007816ec18b3ce26077a08c19ea4713ef25b7063a",
-   "shellCommit": "79035fb45620088712e332b8bd3c509efa43c865",
-   "moduleCommit": "1dc4786c2032f9d25bc6687f958b443f10a998f6",
+   "date": "2026-12-31T19:34:27Z",
+   "fingerprint": "fdd5b877824b475490082372f217aca7988e3b96124d91b7d07443c499a3f790",
+   "shellCommit": "d7595f9c8616b9f7eef14dcadcb651ff5351822b",
+   "moduleCommit": "44086426f441714d1a8b8e4efe26324716353d95",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "042f4794af5a"
+   "dependencies": "ed12e1da5b9c"
   },
   "checks": {
    "format": 1,
    "unit": "checks",
-   "status": "skipped",
-   "why": "none listed",
-   "date": "2026-12-28T10:01:02Z",
-   "fingerprint": "b257fbd4da843df138a5a7d007816ec18b3ce26077a08c19ea4713ef25b7063a",
-   "shellCommit": "79035fb45620088712e332b8bd3c509efa43c865",
-   "moduleCommit": "1dc4786c2032f9d25bc6687f958b443f10a998f6",
+   "status": "pass",
+   "why": "1 ran",
+   "date": "2026-12-31T23:39:18Z",
+   "fingerprint": "fdd5b877824b475490082372f217aca7988e3b96124d91b7d07443c499a3f790",
+   "shellCommit": "882f8b48904169ebe51fdf0a8711e92c3fc41209",
+   "moduleCommit": "44086426f441714d1a8b8e4efe26324716353d95",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "042f4794af5a"
+   "dependencies": "ed12e1da5b9c"
   },
   "golden": {
    "format": 1,
    "unit": "golden",
    "status": "pass",
    "why": "1 view(s) as stored",
-   "date": "2026-12-28T10:01:02Z",
-   "fingerprint": "b257fbd4da843df138a5a7d007816ec18b3ce26077a08c19ea4713ef25b7063a",
-   "shellCommit": "79035fb45620088712e332b8bd3c509efa43c865",
-   "moduleCommit": "1dc4786c2032f9d25bc6687f958b443f10a998f6",
+   "date": "2026-12-31T23:39:18Z",
+   "fingerprint": "fdd5b877824b475490082372f217aca7988e3b96124d91b7d07443c499a3f790",
+   "shellCommit": "882f8b48904169ebe51fdf0a8711e92c3fc41209",
+   "moduleCommit": "44086426f441714d1a8b8e4efe26324716353d95",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "042f4794af5a"
+   "dependencies": "ed12e1da5b9c"
   },
   "links": {
    "format": 1,
    "unit": "links",
    "status": "pass",
-   "why": "5 pages, 7 links, external skipped",
-   "date": "2026-12-28T10:01:02Z",
-   "fingerprint": "b257fbd4da843df138a5a7d007816ec18b3ce26077a08c19ea4713ef25b7063a",
-   "shellCommit": "79035fb45620088712e332b8bd3c509efa43c865",
-   "moduleCommit": "1dc4786c2032f9d25bc6687f958b443f10a998f6",
+   "why": "5 pages (built-in check: relative paths; no anchors, no outside hosts)",
+   "date": "2026-12-31T23:39:18Z",
+   "fingerprint": "fdd5b877824b475490082372f217aca7988e3b96124d91b7d07443c499a3f790",
+   "shellCommit": "882f8b48904169ebe51fdf0a8711e92c3fc41209",
+   "moduleCommit": "44086426f441714d1a8b8e4efe26324716353d95",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "042f4794af5a"
+   "dependencies": "ed12e1da5b9c"
   },
   "rust": {
    "format": 1,
    "unit": "rust",
    "status": "skipped",
    "why": "--no-rust",
-   "date": "2026-12-28T10:01:02Z",
-   "fingerprint": "b257fbd4da843df138a5a7d007816ec18b3ce26077a08c19ea4713ef25b7063a",
-   "shellCommit": "79035fb45620088712e332b8bd3c509efa43c865",
-   "moduleCommit": "1dc4786c2032f9d25bc6687f958b443f10a998f6",
+   "date": "2026-12-31T19:34:27Z",
+   "fingerprint": "fdd5b877824b475490082372f217aca7988e3b96124d91b7d07443c499a3f790",
+   "shellCommit": "d7595f9c8616b9f7eef14dcadcb651ff5351822b",
+   "moduleCommit": "44086426f441714d1a8b8e4efe26324716353d95",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "042f4794af5a"
+   "dependencies": "ed12e1da5b9c"
   }
  },
  "sets": {
-  "042f4794af5a": [
+  "ed12e1da5b9c": [
+   "SUB MODULE - Rosetta.WBSps.ca/.github/complexity-baseline.json",
+   "SUB MODULE - Rosetta.WBSps.ca/.github/workflows/complexity.yml",
    "SUB MODULE - Rosetta.WBSps.ca/.github/workflows/links.yml",
    "SUB MODULE - Rosetta.WBSps.ca/LICENSE",
    "SUB MODULE - Rosetta.WBSps.ca/NOTICE",
@@ -137,6 +139,7 @@
    "SUB MODULE - Rosetta.WBSps.ca/rosetta/uk.json",
    "SUB MODULE - Rosetta.WBSps.ca/rosetta/zgh.json",
    "SUB MODULE - Rosetta.WBSps.ca/test/golden/loudness.json",
+   "SUB MODULE - Rosetta.WBSps.ca/test/locales.test.mjs",
    "SUB MODULE - Rosetta.WBSps.ca/test/module-test.json",
    "SUB MODULE - Rosetta.WBSps.ca/test/run.mjs",
    "SUB MODULE - Rosetta.WBSps.ca/tools/check-rosetta.mjs",
