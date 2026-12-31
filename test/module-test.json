@@ -1,5 +1,6 @@
 {
   "checks": ["node --test SUB MODULE - Rosetta.WBSps.ca/test/locales.test.mjs"],
+  "links": {"ignore": ["^\\$\\{l\\.code\\}-"]},
   "views": [
     {"view": "loudness", "page": {".fv-group-btn .footer-view-name": 17}}
   ]
