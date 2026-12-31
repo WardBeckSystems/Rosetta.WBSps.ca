@@ -7,9 +7,9 @@
  * languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like this EBU languages to cover a list of words
  * like a rosetta stone").
  *
- * In the MXL theme the page shows the language chosen in the XTM (Ward-Beck XTM console) Settings, MXL Language. The MXL logo does not change the
- * language (XTM#334: a click on a badge must not change what an operator reads on air). A change into MXL from another
- * theme keeps the language chosen. The other themes are always English.
+ * The page shows the language chosen in the XTM (Ward-Beck XTM console) Settings, Language, in every theme. No logo changes the language
+ * (XTM#334: a click on a badge must not change what an operator reads on air): not the MXL logo, and not a change of
+ * theme by another logo. Until a language is chosen, every theme is in English.
  *
  * The engine works word by word, the longest phrase first, and keeps the case of the original (KEY LABELS stay
  * capitals). It changes all that the page shows: its text, titles and aria labels (a MutationObserver follows the
@@ -54,7 +54,7 @@ const ENGLISH: Locale = { lang: 'en', country: 'CA' };
 let chosen: Locale = pathLocale() ?? (() => {
   try { return parseLocale(localStorage.getItem(KEY_LOCALE) ?? localStorage.getItem(KEY)) ?? ENGLISH; } catch { return ENGLISH; }
 })();
-/** The language shown: the chosen language in MXL, else English (also until the list has loaded). */
+/** The language shown: the chosen language, or English until its list has loaded. */
 let lang: LanguageCode = 'en';
 let country = 'CA';
 let re: RegExp | null = null;
@@ -73,8 +73,6 @@ const wordIn = (word: Record<LanguageCode, string>): string | undefined => {
 /** Tells if a language is written right to left. */
 const isRightToLeft = (code: string) => !!LANGUAGES.find((language) => language.code === code)?.rtl;
 
-/** Tells if the MXL theme shows. */
-const isMxl = () => document.body?.classList.contains('theme-mxl') ?? false;
 /** Escapes text for a RegExp. */
 const escapeRegularExpression = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -327,20 +325,21 @@ function writeAddress(shown: Locale): void {
   const folder = appFolder();
   if (folder == null) return;
   const language = LANGUAGES.find((candidate) => candidate.code === shown.lang)!;
-  const bare = shown.lang === 'en' && (!pathLocale() || !language.countries.includes(shown.country) || !isMxl());
+  const bare = shown.lang === 'en' && (!pathLocale() || !language.countries.includes(shown.country));
   const path = bare ? folder : `${folder}${tagOf(shown)}`;
   if (path !== location.pathname) history.replaceState(history.state, '', `${path}${location.search}${location.hash}`);
 }
 
 /** Loads the words when needed, writes the address, and shows the page in the language that must show now. */
 async function apply(): Promise<void> {
-  if (isMxl() && chosen.lang !== 'en') {
+  if (chosen.lang !== 'en') {
     try {
       if (!wordList) { wordList = await fetchJson('rosetta.json'); build(wordList!); }
       if (!files.has(chosen.lang)) files.set(chosen.lang, await fetchJson(`rosetta/${chosen.lang}.json`));
     } catch { return; }
   }
-  const want: Locale = isMxl() && wordList ? chosen : ENGLISH;
+  // every theme shows the language chosen: a footer logo changes the look, never the words (XTM#334)
+  const want: Locale = wordList ? chosen : ENGLISH;
   writeAddress(want);
   if (want.lang === lang && want.country === country) return;
   lang = want.lang;
@@ -370,12 +369,10 @@ export function resetLanguage(): void { choose({ lang: 'en', country: ENGLISH.co
 /** Chooses a locale by its tag (fr-CA), as the address has it. */
 export function setLocale(tag: string): void { const locale = parseLocale(tag); if (locale) choose(locale); }
 
-/** Starts the Rosetta Stone: the window functions for index.html, the theme watcher, and the first show. Why: src/app.ts calls it one time. */
+/** Starts the Rosetta Stone: the window functions for index.html, and the first show. Why: src/app.ts calls it one time. */
 export function initialiseRosetta(): void {
   (window as any).cycleLanguage = cycleLanguage;
   (window as any).resetLanguage = resetLanguage;
   (window as any).setLocale = setLocale;
-  // The theme is a body class. Out of MXL: English. Back in MXL: the language chosen.
-  new MutationObserver(() => void show()).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   void show();
 }

@@ -3,11 +3,11 @@
 The Rosetta Stone of the Ward-Beck XTM (Ward-Beck XTM console): each word of the console next to its translations, and the engine that shows
 the whole page in another language.
 
-- In the MXL (Media eXchange Layer) theme, the page shows in the language chosen in the XTM's Settings (MXL
-  Language). The MXL logo does not change the language (XTM#334).
+- The page shows in the language chosen in the XTM's Settings (Language), in every theme. No logo changes the
+  language: not the MXL (Media eXchange Layer) logo, and not a change of theme by any other logo (XTM#334).
 - There are 43 languages. Each pair of a language and a country where people speak it is an address of the console
   (`/fr-CA`, `/de-CH`, `/ar-EG` …).
-- The page shows another language only in the MXL theme. The other themes are always English.
+- Until a language is chosen, every theme is in English.
 - The user asked for it (user, 2026-12-06: "MXL every time you press the MXL logo all the text should change
   languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like each of these to be a part of the URL"). Since XTM#334 the logo does not turn the language: a
   click on a badge must not change what an operator reads on air.
@@ -18,14 +18,13 @@ the whole page in another language.
 look up the name of a key in a different language.
 
 **How it works.** Each language has a file with the words of the console. The engine replaces the English words on the
-page: keys, tooltips and screens. It works only in the MXL (Media eXchange Layer) theme; all other themes stay in
-English. Names, code and addresses stay as they are. It needs no Audio Tap.
+page: keys, tooltips and screens. It works in every theme. Names, code and addresses stay as they are. It needs no Audio Tap.
 
 ### How to show the console in your language
 
-1. Open the XTM in the MXL theme.
+1. Open the XTM.
 2. Open Settings.
-3. Pick your language and country at MXL Language.
+3. Pick your language and country at Language.
 
 The page changes at once, and this browser keeps your choice.
 
@@ -49,14 +48,14 @@ The check tells if the file still agrees with the word list.
 
 | What you see | Cause | What to do |
 |---|---|---|
-| The page stays in English. | The theme is not MXL. | Select the MXL theme in Settings. |
+| The page stays in English. | No language is chosen, or its file did not load. | Choose the language in Settings, Language. Load the page again. |
 | One word stays in English. | The word is a name, or it is not in the word list. | Look for it in the Rosetta guide. Add it when it is absent. |
-| A push on the MXL logo does not change the language. | The logo does not do this. | Use MXL Language in Settings. |
+| A push on a logo does not change the language. | No logo does this. | Use Language in Settings. |
 
 ## How to use
 
 1. Open the XTM at an address with a language, for example https://xtm.wbsps.ca/fr-CA.
-2. Or open the MXL theme and choose the language in Settings, MXL Language.
+2. Or choose the language in Settings, Language. It shows in every theme.
 3. To see all words and all addresses, open the Rosetta guide in the GUIDES side bar.
 
 The browser keeps the language that you choose.
