@@ -12,6 +12,47 @@ the whole page in another language.
   languages … EBU … FRENCH, GERMAN, DUTCH", "UKRAINIAN", "I would like each of these to be a part of the URL"). Since XTM#334 the logo does not turn the language: a
   click on a badge must not change what an operator reads on air.
 
+## Manual
+
+**What it is for.** Rosetta shows the XTM in your language. Use it when an operator does not read English well, or to
+look up the name of a key in a different language.
+
+**How it works.** Each language has a file with the words of the console. The engine replaces the English words on the
+page: keys, tooltips and screens. It works only in the MXL (Media eXchange Layer) theme; all other themes stay in
+English. Names, code and addresses stay as they are. It needs no Audio Tap.
+
+### How to show the console in your language
+
+1. Open the XTM in the MXL theme.
+2. Open Settings.
+3. Pick your language and country at MXL Language.
+
+The page changes at once, and this browser keeps your choice.
+
+### How to give a colleague an address in their language
+
+1. Pick the language as above, or find its address in the Rosetta guide (the GUIDES side bar).
+2. Send the address, for example https://xtm.wbsps.ca/fr-CA.
+
+The page opens in that language.
+
+### How to correct a wrong word
+
+1. Find the English word in the Rosetta guide.
+2. Read the rules in [TRANSLATING.md](TRANSLATING.md).
+3. Correct the word in `rosetta/<code>.json`.
+4. Run `node tools/check-rosetta.mjs`.
+
+The check tells if the file still agrees with the word list.
+
+### When it does not work
+
+| What you see | Cause | What to do |
+|---|---|---|
+| The page stays in English. | The theme is not MXL. | Select the MXL theme in Settings. |
+| One word stays in English. | The word is a name, or it is not in the word list. | Look for it in the Rosetta guide. Add it when it is absent. |
+| A push on the MXL logo does not change the language. | The logo does not do this. | Use MXL Language in Settings. |
+
 ## How to use
 
 1. Open the XTM at an address with a language, for example https://xtm.wbsps.ca/fr-CA.
