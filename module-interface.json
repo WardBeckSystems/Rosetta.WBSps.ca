@@ -4,10 +4,12 @@
   "path": "SUB MODULE - Rosetta.WBSps.ca",
   "shell": {
     "repository": "https://github.com/WardBeckSystems/XTM.WBSps.ca.git",
-    "commit": "db1b52c5c038396cba1c11b8185f8997b133ad0b"
+    "commit": "b9ffeea9005bfe1d02e7f50dd8909aeb028a77d7"
   },
   "takes": {
-    "shell": [],
+    "shell": [
+      "--test"
+    ],
     "otherModules": [],
     "packages": [],
     "audioTapWorkspace": [],
