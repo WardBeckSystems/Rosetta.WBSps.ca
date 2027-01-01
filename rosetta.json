@@ -5331,6 +5331,9 @@
   "Back to the schematic",
   "Download the entries shown as a CSV file",
   "Download the entries shown as a JSON file",
-  "Open the API reference: every control, storage key and Tap address"
+  "Open the API reference: every control, storage key and Tap address",
+  "TEST MODE on: the test transmitters (tones on AES#, Bit Spitter, batch, arpeggio, DA outputs, wrapped streams) can go on the wire. Timecode and clock senders send with TEST MODE on or off. Click to hold the test transmitters.",
+  "TEST MODE off: the Tap holds every test transmitter off the wire (their settings stay), and Discovery announces none of its wrapped streams. Timecode and clock senders keep sending. Click to bring the test transmitters back as they were left.",
+  "NO TAP: start the Ward-Beck Audio Tap to switch TEST MODE"
  ]
 }
